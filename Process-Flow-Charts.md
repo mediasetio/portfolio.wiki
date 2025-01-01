@@ -1,1 +1,1 @@
-Standard BPM annotations.
+Standard BPM annotations.![MSFT Process Flow](https://github.com/mediasetio/portfolio/blob/main/msft-wwlp.png)
