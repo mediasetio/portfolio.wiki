@@ -1,4 +1,4 @@
-# Licensing and Pricing Business Process Flow
+![New Personal Account Activation](https://github.com/mediasetio/portfolio/blob/main/images/01%20New%20personal%20account%20activation.png)# Licensing and Pricing Business Process Flow
 ![Standard BPM Format](https://github.com/mediasetio/portfolio/blob/main/images/msft-wwlp.png)
 
 # Activity Diagram
