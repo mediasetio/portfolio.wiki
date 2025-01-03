@@ -2,7 +2,7 @@
 ### [Narratives](Narratives)
 ### [Personas Definition](Personas-Definition)
 ### [Roadmaps](Roadmaps)
-### [Prioritization Frameworks (UBER + Scoring Model)](Prioritization-Frameworks)
+### [Prioritization Frameworks](Prioritization-Frameworks)
 
 ## Product Definition
 - [Use Cases](Use-Cases)
