@@ -1,4 +1,4 @@
-## Product Planning
+# Product Planning
 ### [Narratives](Narratives)
 ### [Personas Definition](Personas-Definition)
 ### [Roadmaps](Roadmaps)
