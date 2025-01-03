@@ -1,20 +1,16 @@
 # Product Planning
 ### [Narratives](Narratives)
-### [Personas Definition](Personas-Definition)
 ### [Roadmaps](Roadmaps)
-### [Prioritization Frameworks](Prioritization-Frameworks)
 
 # Product Definition
 ### [Use Cases](Use-Cases)
 ### [PRDs](PRDs)
-### [Vision Documents](Vision-Documents)
 
-## Process Modeling
-- [Flow Charts](Flow-Charts)
-- [Process Flows](Process-Flows)
-- [Sequence Diagrams](Sequence-Diagrams)
-- [Activity Diagrams](Activity-Diagrams)
-- [Business Process Diagrams](Business-Process-Diagrams)
+# Process Modeling
+### [Flow Charts](Flow-Charts)
+### [Process Flows](Process-Flows)
+### [Sequence Diagrams](Sequence-Diagrams)
+### [Business Process Diagrams](Business-Process-Diagrams)
 
 ## Design
 - [UX (Wireframes)](UX-Wireframes)
