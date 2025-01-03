@@ -1,4 +1,4 @@
-# MediaSet Portfolio Wiki
+# MediaSet Portfolio
 
 We've organized this Wiki to showcase our experience going full circle in a product development lifecycle. The reality of our work is that we often join teams midstream and it's rare that we get to complete every possible deliverable in one single project. We could get our hands on 20% or 30% of what's needed, based on what's already staffed and completed. 
 
