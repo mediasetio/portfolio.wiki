@@ -7,13 +7,11 @@
 ### [Process Flow Charts](Process-Flow-Charts)
 ### [Sequence Diagrams](Sequence-Diagrams)
 
-## Design
-- [UX (Wireframes)](UX-Wireframes)
-- [Creative Design](Creative-Design)
-- [Digital Design](Digital-Design)
-- [Mobile Design](Mobile-Design)
-- [Print Design](Print-Design)
-- [Design Reviews with Mockups](Design-Reviews-with-Mockups)
+# Design
+### [UX (Wireframes)](UX-Wireframes)
+### [Digital Design](Digital-Design)
+### [Mobile Design](Mobile-Design)
+### [Print Design](Print-Design)
 
 ## Product Documentation
 - [Product Manuals](Product-Manuals)
