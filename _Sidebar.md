@@ -1,10 +1,8 @@
-# Product Planning
+# Product Definition & Planning
 ### [Narratives](Narratives)
-### [Roadmaps](Roadmaps)
-
-# Product Definition
 ### [Use Cases](Use-Cases)
 ### [PRDs](PRDs)
+### [Roadmaps](Roadmaps)
 
 # Process Modeling
 ### [Flow Charts](Flow-Charts)
