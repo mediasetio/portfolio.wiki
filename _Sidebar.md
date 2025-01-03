@@ -1,8 +1,8 @@
 ## Product Planning
-### - [Narratives](Narratives)
-### - [Personas Definition](Personas-Definition)
-### - [Roadmaps](Roadmaps)
-### - [Prioritization Frameworks (UBER + Scoring Model)](Prioritization-Frameworks)
+### [Narratives](Narratives)
+### [Personas Definition](Personas-Definition)
+### [Roadmaps](Roadmaps)
+### [Prioritization Frameworks (UBER + Scoring Model)](Prioritization-Frameworks)
 
 ## Product Definition
 - [Use Cases](Use-Cases)
