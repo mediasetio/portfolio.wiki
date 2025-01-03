@@ -5,10 +5,8 @@
 ### [Roadmaps](Roadmaps)
 
 # Process Modeling
-### [Flow Charts](Flow-Charts)
-### [Process Flows](Process-Flows)
+### [Process Flow Charts](Process-Flow-Charts)
 ### [Sequence Diagrams](Sequence-Diagrams)
-### [Business Process Diagrams](Business-Process-Diagrams)
 
 ## Design
 - [UX (Wireframes)](UX-Wireframes)
