@@ -1,5 +1,5 @@
 # Product Planning
-## [Narratives](Narratives)
+### [Narratives](Narratives)
 ### [Personas Definition](Personas-Definition)
 ### [Roadmaps](Roadmaps)
 ### [Prioritization Frameworks](Prioritization-Frameworks)
