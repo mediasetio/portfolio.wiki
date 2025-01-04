@@ -1,21 +1,27 @@
 # Transportation
-Uber - Digital W9 in Driver Partner Portal
-Uber - Digital W9 in UberEats Restaurant Manager
+## Uber 
+Digital W9 in Driver Partner Portal
+Digital W9 in UberEats Restaurant Manager
 
 # Marketing
-Google
+## Google
+SAMPI Email Performance Analytics
 
 # Advertising
-Microsoft
+## Microsoft
+AdCenter
 
 # Education
-YouTube Creator Academy (Course Builder)
+## YouTube 
+Creator Academy (Course Builder)
 
 # Finance
+## American Express
 AMEX Global Corporate Payments (Partner Portal Referral Management)
 
 # Healthcare
-Syncordia - OWL (Medical Billing)
+## Health Services Integration
+HSI OWL (Medical Billing)
 
 # Fintech
 Loctax (Tax Technology)
