@@ -2,7 +2,11 @@
 
 ## Uber Driver App
 
-### Tax summaries can be used to file applications for COVID-19 related unemployment benefits.
-### B-Notice Warnings
-### Withholding Warnings
+### Tax Summaries Tips
+Tax summaries can be used to file applications for COVID-19 related unemployment benefits.
 
+### B-Notice Warnings
+Your tax info needs to be updated.
+
+### Withholding Warnings
+Your earnings may be impacted.
