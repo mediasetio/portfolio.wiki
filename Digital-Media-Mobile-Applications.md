@@ -19,11 +19,3 @@ AMEX_Partner_Portal-v0-6-1small 2
 
 ### Hover States
 Driver App → W9 in Driver App (hover states)
-
-# Messaging 
-
-### In-App Messaging
-Tax summaries can be used to file applications for COVID-19 related unemployment benefits.
-B-Notice Warnings
-Withholding Warnings
-
