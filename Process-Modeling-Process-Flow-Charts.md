@@ -9,6 +9,3 @@
 ## Frontier
 
 ## T-Mobile
-
-# Sequence Diagrams
-## Hawaiian Telecom
