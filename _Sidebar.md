@@ -1,5 +1,5 @@
 # Digital Media
-### Mobile Applications
+## Mobile Applications
 ### Web Applications
 ### Messaging
 
