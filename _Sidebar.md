@@ -15,10 +15,6 @@
 # Quality Assurance
 ### [UAT Documentation](Quality-Assurance-UAT-Documentation)
 
-# Process Modeling
-### [Process Flow Charts](Process-Modeling-Process-Flow-Charts)
-### [Sequence Diagrams](Process-Modeling-Sequence-Diagrams)
-
 # Product Definition
 ### [Specifications](Product-Definition-Specifications)
 ### [Narratives](Product-Definition-Narratives)
@@ -26,6 +22,10 @@
 ### [Wireframes](Product-Definition-Wireframes)
 ### [PRDs](Product-Definition-PRDs)
 ### [Templates](Product-Definition-Templates)
+
+# Process Modeling
+### [Process Flow Charts](Process-Modeling-Process-Flow-Charts)
+### [Sequence Diagrams](Process-Modeling-Sequence-Diagrams)
 
 # Websites
 ### [Enterprise Websites](Websites-Enterprise-Websites)
