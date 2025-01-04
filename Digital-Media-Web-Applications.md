@@ -2,6 +2,9 @@
 Uber - Digital W9 in Driver Partner Portal
 Uber - Digital W9 in UberEats Restaurant Manager
 
+# Marketing
+Google
+
 # Education
 YouTube Creator Academy (Course Builder)
 
