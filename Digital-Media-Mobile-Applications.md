@@ -7,3 +7,14 @@
 
 ### Uber Eats Restaurant Manager
 → Attention: Your earnings may be impacted. (W9_Eats_B-Notice)
+
+# UX Writing
+### Navigation 
+(mobile app)
+(responsive site) → AMEX Partner Portal
+AMEX_Partner_Portal-v0-6-1small 2
+
+### User Communication Content
+
+### Hover States
+Driver App → W9 in Driver App (hover states)
