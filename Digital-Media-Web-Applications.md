@@ -7,7 +7,8 @@ Tax Documentation Management
 Process Flow
 ![B-Notice Proposed Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_B-Notice_Proposed_Process_Flow.jpeg)
 
-![Upload Docs Before and After](https://github.com/mediasetio/portfolio/blob/main/images/Upload_SSN_Card_Manage_Documents_Mockup.png)
+![Upload Docs Before and After]
+(https://github.com/mediasetio/portfolio/blob/main/images/Upload_SSN_Card_Manage_Documents_Mockup.png)
 
 ![Upload EIN Verification Letter Warning and UI](https://github.com/mediasetio/portfolio/blob/main/images/Upload_EIN_Verification_Letter_Manage_Documents_Mockup.png)
 
