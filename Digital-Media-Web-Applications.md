@@ -2,6 +2,11 @@
 ## Uber 
 Digital W9 in Driver Partner Portal
 Digital W9 in UberEats Restaurant Manager
+Tax Documentation Management
+
+Process Flow
+![B-Notice Proposed Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_B-Notice_Proposed_Process_Flow.jpeg)
+
 
 # Marketing
 ## Google
