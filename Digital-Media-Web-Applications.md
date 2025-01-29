@@ -4,13 +4,16 @@ Digital W9 in Driver Partner Portal
 Digital W9 in UberEats Restaurant Manager
 Tax Documentation Management
 
-(Sole Proprietor) Upload missing tax docs to avoid tax regulatory withholding.
+### (Sole Proprietor) Upload missing tax docs to avoid tax regulatory withholding.
+
 ![Upload EIN Verification Letter Warning and UI](https://github.com/mediasetio/portfolio/blob/main/images/Upload_EIN_Verification_Letter_Manage_Documents_Mockup.png)
 
-(Company) Upload missing tax documentation to avoid tax regulatory withholding.
+### (Company) Upload missing tax documentation to avoid tax regulatory withholding.
+
 ![Upload Docs Before and After](https://github.com/mediasetio/portfolio/blob/main/images/Upload_SSN_Card_Manage_Documents_Mockup.png)
 
-Process Flow
+### B-Notice Proposed Process Flow
+
 ![B-Notice Proposed Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_B-Notice_Proposed_Process_Flow.jpeg)
 
 # Marketing
