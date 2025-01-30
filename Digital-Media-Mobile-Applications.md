@@ -4,9 +4,6 @@
 
 ![W9 Tax Form in Driver App 3 Step Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_Driver_App_3_Step_W9_Form_Driver_App.png)
 
-### W9 In-App Content
-![In App Content W9 Tax Form Uber Driver App](https://github.com/mediasetio/portfolio/blob/main/images/w9-in-app-content-uber-driver-app.png)
-
 ### Updating SSN
 
 ### Uber Eats Restaurant Manager
