@@ -2,6 +2,8 @@
 
 ## Uber Driver App
 
+![W9 Tax Form in Driver App 3 Step Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_Driver_App_3_Step_W9_Form_Driver_App.png)
+
 ### W9 In-App Content
 ### Updating SSN
 
