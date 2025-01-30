@@ -24,6 +24,5 @@ Driver App → W9 in Driver App
 
 ![Tax Form Delivery Method Selection Digital or Mail Uber Driver App Mockups](https://github.com/mediasetio/portfolio/blob/main/images/delivery-method-tax-forms-uber-driver-app-mockup.png)
 
-![tax settings navigation and entry point uber driver app](https://github.com/mediasetio/portfolio/blob/main/images/tax_settings_entry_point_and_navigation_uber_driver_app.png)
 (responsive site) → AMEX Partner Portal
 AMEX_Partner_Portal-v0-6-1small 2
