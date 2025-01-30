@@ -20,6 +20,8 @@ Driver App → W9 in Driver App
 
 ### Navigation
 
+![Entry Point and Navigation to Tax Profiles and Tax Documents Uber Driver App](https://github.com/mediasetio/portfolio/blob/main/images/entry-point-and-navigation-tax-info-settings-driver-app-mockup.png)
+
 ![tax settings navigation and entry point uber driver app](https://github.com/mediasetio/portfolio/blob/main/images/tax_settings_entry_point_and_navigation_uber_driver_app.png)
 (responsive site) → AMEX Partner Portal
 AMEX_Partner_Portal-v0-6-1small 2
