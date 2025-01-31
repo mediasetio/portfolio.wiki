@@ -2,12 +2,17 @@
 
 ## Microsoft
 
+### GPO
+
 ![Incentives Processing Flow Chart](https://github.com/mediasetio/portfolio/blob/main/OEM2_Process_Incentives_Process_Flow.png)
 
 ![Incentive Management Business Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/AOC_Manage_Incentives_Process_Flow.png)
 
 ### WWLP
-### GPO
+
+![Requirements Management Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/requirements-management-process-flow.png)
+
+![Planning Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/planning-and-execution-flow-chart.png)
 
 ## AT&T Wireless
 
