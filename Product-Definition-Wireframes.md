@@ -10,6 +10,6 @@
 
 ### PropertyWare
 
-![Account Services Preferences Wireframe](https://github.com/mediasetio/portfolio/blob/main/images/wireframes-account-services-preferences-saas-property-mgt.png)
+![Wireframes Account Service SAAS](https://github.com/mediasetio/portfolio/blob/main/images/wireframes-account-services-preferences-saas-property-mgt.png)
 
 ### AT&T Wireless
