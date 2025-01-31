@@ -16,6 +16,8 @@
 
 ## AT&T Wireless
 
+![Registration Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/3G_Microcell_Registration_Process_Flow.png)
+
 ## Frontier
 
 ![Customer Going on Vacation Business Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/vacation-process-flow.png)
