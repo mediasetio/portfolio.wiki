@@ -33,3 +33,5 @@
 ![Residential Install Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/Residential-Installation-Landline-Business-Process-Flow.png)
 
 ## T-Mobile
+
+![Defect Resolution Process Flow Test Director](https://github.com/mediasetio/portfolio/blob/main/images/defect-resolution-process-flow-telecom.png)
