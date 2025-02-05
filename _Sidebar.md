@@ -21,6 +21,7 @@
 ### [Use Cases](Product-Definition-Use-Cases)
 ### [Wireframes](Product-Definition-Wireframes)
 ### [PRDs](Product-Definition-PRDs)
+### [Copy Decks](Product-Definition-Copy-Decks)
 ### [Templates](Product-Definition-Templates)
 
 # Process Modeling
