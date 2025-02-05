@@ -35,3 +35,9 @@
 ## T-Mobile
 
 ![Defect Resolution Process Flow Test Director](https://github.com/mediasetio/portfolio/blob/main/images/defect-resolution-process-flow-telecom.png)
+
+## Uber
+
+### B-Notice Proposed Process Flow
+
+![B-Notice Proposed Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_B-Notice_Proposed_Process_Flow.jpeg)
