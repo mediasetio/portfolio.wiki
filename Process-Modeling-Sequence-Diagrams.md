@@ -7,4 +7,6 @@
 
 ![Use Case Description](https://github.com/mediasetio/portfolio/blob/main/images/use-case-description-new-business.png)
 
+![Operations Step by Step](https://github.com/mediasetio/portfolio/blob/main/images/operations_setup_new_govt_account.png)
+
 ## Maritime Logistics
