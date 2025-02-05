@@ -1,5 +1,5 @@
 Finance
-## American Express Global Corporate Payments
+## American Express - Global Corporate Payments - Partner Referral Management
 
 ![Partner Portal Home Hero and Overview](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_home_hero.png)
 
@@ -30,10 +30,6 @@ AdCenter
 # Education
 ## YouTube 
 Creator Academy (Course Builder)
-
-# Finance
-## American Express
-AMEX Global Corporate Payments (Partner Portal Referral Management)
 
 # Healthcare
 ## Health Services Integration
