@@ -29,5 +29,4 @@
 ### [Sequence Diagrams](Process-Modeling-Sequence-Diagrams)
 
 # Websites
-### [Enterprise Websites](Websites-Enterprise-Websites)
 ### [Consumer Websites](Websites-Consumer-Websites)
