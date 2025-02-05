@@ -8,7 +8,6 @@ After
 
 ![Uber Tax Summary Mockup FPO p3-4](https://github.com/mediasetio/portfolio/blob/main/images/uber-au-tax-summary-fpo-p3-4.png)
 
-PDF Download
-[PDF Download FPO Mockups](https://github.com/mediasetio/portfolio/blob/main/images/Australia_Tax_Summaries_Updated_v2.pdf)
+[Download Mockups PDF](https://github.com/mediasetio/portfolio/blob/main/images/Australia_Tax_Summaries_Updated_v2.pdf)
 
 ![1099 Tax Form Preview Uber Driver App Mockup](https://github.com/mediasetio/portfolio/blob/main/images/1099-tax-form-preview-uber-driver-app.png)
