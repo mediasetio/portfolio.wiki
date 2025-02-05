@@ -3,7 +3,7 @@ Finance
 
 ![Partner Portal Home Hero and Overview](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_home_hero.png)
 
-![Referral Management Screen](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_referral_management.png)
+![Partner Portal Lead Submission and Referral Management](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_referral_management.png)
 
 # Transportation
 ## Uber 
