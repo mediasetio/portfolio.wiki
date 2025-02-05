@@ -1,8 +1,7 @@
 Finance
 ## American Express Global Corporate Payments
-![Partner Portal Home Page Hero Image](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_home_page.png)
 
-![Home Page Nav](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_home_page_2.png)
+![Partner Portal Home Hero and Overview](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_home_hero.png)
 
 ![Referral Management Screen](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_referral_management.png)
 
