@@ -32,6 +32,10 @@
 
 ![Residential Install Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/Residential-Installation-Landline-Business-Process-Flow.png)
 
+## Propertyware
+
+![Contracting and Provisioning Process Flow Property Management](https://github.com/mediasetio/portfolio/blob/main/images/Contracting_and_Provisioning_Process_Flow_Property_Management.png)
+
 ## T-Mobile
 
 ![Defect Resolution Process Flow Test Director](https://github.com/mediasetio/portfolio/blob/main/images/defect-resolution-process-flow-telecom.png)
