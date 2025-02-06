@@ -16,11 +16,10 @@
 ### [UAT Documentation](Quality-Assurance-UAT-Documentation)
 
 # Product Definition
-### [Specifications](Product-Definition-Specifications)
-### [Narratives](Product-Definition-Narratives)
-### [Use Cases](Product-Definition-Use-Cases)
+### [PRDs and Specifications](Product-Definition-PRDs-and-Specifications)
 ### [Wireframes](Product-Definition-Wireframes)
-### [PRDs](Product-Definition-PRDs)
+### [Use Cases](Product-Definition-Use-Cases)
+### [Narratives](Product-Definition-Narratives)
 ### [Copy Decks](Product-Definition-Copy-Decks)
 ### [Templates](Product-Definition-Templates)
 
