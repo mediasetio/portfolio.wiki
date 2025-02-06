@@ -6,9 +6,9 @@
 
 # In-App Microcopy
 
-## Uber Driver App
+## Uber
 
-### Navigation
+### Navigation | Driver App
 
 ![Entry Point and Navigation to Tax Profiles and Tax Documents Uber Driver App](https://github.com/mediasetio/portfolio/blob/main/images/entry-point-and-navigation-tax-info-settings-driver-app-mockup.png)
 
