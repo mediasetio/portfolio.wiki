@@ -53,3 +53,9 @@
 ### B-Notice Proposed Process Flow
 
 ![B-Notice Proposed Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_B-Notice_Proposed_Process_Flow.jpeg)
+
+Healthcare Service Integrations
+
+![Healthcare Claim Entry Process Flow Current State](https://github.com/mediasetio/portfolio/blob/main/images/healthcare_claim_entry_current_state_process_flow_chart.png)
+
+![Healthcare Claim Entry Process Flow Future State](https://github.com/mediasetio/portfolio/blob/main/images/healthcare_claim_entry_future%20_state_process_flow_chart.png)
