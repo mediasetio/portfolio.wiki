@@ -35,5 +35,7 @@ Creator Academy (Course Builder)
 ## Health Services Integration
 HSI OWL (Medical Billing)
 
+![Claims Management Web Application](https://github.com/mediasetio/portfolio/blob/main/images/medical_claims_management_web_desktkop.png)
+
 # Fintech
 Loctax (Tax Technology)
