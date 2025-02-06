@@ -1,10 +1,10 @@
+# In-App Microcopy
+
 ## AMEX
 
 ### Responsive Mobile Web Application
 
 ![AMEX Responsive Mobile Web Application](https://github.com/mediasetio/portfolio/blob/main/images/amex_partner_portal_responsive_mobile_application.png)
-
-# In-App Microcopy
 
 ## Uber
 
