@@ -14,6 +14,14 @@
 
 ![Planning Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/planning-and-execution-flow-chart.png)
 
+## Google
+
+### AdWords Marketing
+
+![Google Adwords Marketing Voucher Redeeming Process Current](https://github.com/mediasetio/portfolio/blob/main/images/google_adwords_marketing_voucher_redeeming_process_current_state.png)
+
+![Google Adwords Marketing Voucher Redeeming Process Future](https://github.com/mediasetio/portfolio/blob/main/images/google_adwords_marketing_voucher_redeeming_process_future_state.png)
+
 ## AT&T Wireless
 
 ![Registration Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/3G_Microcell_Registration_Process_Flow.png)
