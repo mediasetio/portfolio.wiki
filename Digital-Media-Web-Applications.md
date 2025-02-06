@@ -19,6 +19,10 @@ Tax Documentation Management
 ## Google
 SAMPI Email Performance Analytics
 
+![Email Campaign Performance Analytics Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi-email-performance_analytics_campaigns_web_application.png)
+
+![Email Analytics Home Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi_email_performance_analytics_web_application_home.png)
+
 # Advertising
 ## Microsoft
 AdCenter
