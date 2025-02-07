@@ -7,14 +7,14 @@
 ![AMEX Responsive Mobile Web Application](https://github.com/mediasetio/portfolio/blob/main/images/amex_partner_portal_responsive_mobile_application.png)
 
 ## JCPenney
-### Native Mobile Application
+### Responsive Mobile Application
 ![Track Purchases Mobile App Rewards](https://github.com/mediasetio/portfolio/blob/main/images/jcp_mobile_designs_content_track_purchases.png)
 
 ![Digital Rewards Mobile App](https://github.com/mediasetio/portfolio/blob/main/images/jcp_mobile_designs_content_digital_rewards.png)
 
 ## Uber
 
-### Navigation | Driver App
+### Navigation | Driver App | Native Mobile Application
 
 ![Entry Point and Navigation to Tax Profiles and Tax Documents Uber Driver App](https://github.com/mediasetio/portfolio/blob/main/images/entry-point-and-navigation-tax-info-settings-driver-app-mockup.png)
 
