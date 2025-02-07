@@ -10,8 +10,11 @@
 
 ![IRS 9W Tax Form and Mobile Wireframes Driver App FPO Mockups](https://github.com/mediasetio/portfolio/blob/main/images/IRS-W9-Tax-Form-and-Mobile-Wireframes-Uber-Driver-App.png)
 
+## YouTube
 
-### YouTube
+### Creator Academy
+
+![Wireframes YouTube Course Builder Creator Academy Grow Subscribers Courses](https://github.com/mediasetio/portfolio/blob/main/images/wireframes_course_builder_home_progress_screen_yt.png)
 
 ### Genentech
 ![Wireframe Sentiment Analysis](https://github.com/mediasetio/portfolio/blob/main/images/wireframe_sentiment_analysis_dashboard.png)
