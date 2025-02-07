@@ -15,6 +15,10 @@ Tax Documentation Management
 
 ![Upload EIN Verification Letter Warning and UI](https://github.com/mediasetio/portfolio/blob/main/images/Upload_EIN_Verification_Letter_Manage_Documents_Mockup.png)
 
+![Uber Eats Restaurant Manager Dashboard](https://github.com/mediasetio/portfolio/blob/main/images/uber_eats_restaurant_manager_left_nav_entry_point.png)
+
+![Uber Eats Restaurant Manager Tax Documents Forms and Summaries](https://github.com/mediasetio/portfolio/blob/main/images/uber_eats_restaurant_manager_tax_documents.png)
+
 # Marketing
 ## Google
 
