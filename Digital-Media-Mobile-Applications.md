@@ -22,14 +22,7 @@
 
 ![W9 Tax Form in Driver App 3 Step Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_Driver_App_3_Step_W9_Form_Driver_App.png)
 
-### Updating SSN
-
-### Uber Eats Restaurant Manager
-→ Attention: Your earnings may be impacted. (W9_Eats_B-Notice)
-
-# UX Writing
-
-# User Communication
+## UX Writing, User Communication
 
 ### Tap States
 Driver App → W9 in Driver App
