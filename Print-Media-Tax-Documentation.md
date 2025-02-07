@@ -6,6 +6,7 @@
 
 ![Uber Tax Summary Mockup FPO p3-4](https://github.com/mediasetio/portfolio/blob/main/images/uber-au-tax-summary-fpo-p3-4.png)
 
+### U.S. 1099 Tax Forms for Filing Tax Returns, Driver Partners
 ![1099 Tax Forms In Uber Driver App Content Mockup](https://github.com/mediasetio/portfolio/blob/main/images/1099_tax_forms_in_driver_app_uber.png)
 
 ### Belgium Tax Documents in Driver App, Rides, Driver Partners
