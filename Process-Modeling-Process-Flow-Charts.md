@@ -71,7 +71,7 @@ Healthcare Service Integrations
 ### Tax Technology Pillar 2 Proposed Future State Process Flow
 ![Tax Technology Pillar 2 Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/tech_technology_pillar2_future_state_process.png)
 
-## Uber
+## T-Mobile
 
 ### Retail Store and Sales Operations
 
