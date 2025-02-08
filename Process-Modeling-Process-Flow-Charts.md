@@ -67,3 +67,6 @@ Healthcare Service Integrations
 
 ### Government Incentives for Home Charging at Home Owners Associations
 ![Norwegian Government Incentives For Home Charging Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/hoa_energy_incentives_for_home_charging_process_flow.png)
+
+### Tax Technology Pillar 2 Proposed Future State Process Flow
+![Tax Technology Pillar 2 Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/tech_technology_pillar2_future_state_process.png)
