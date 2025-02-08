@@ -64,3 +64,6 @@ Healthcare Service Integrations
 ### Plug and Charge Process Flow
 
 ![ISO 15118 Plug And Charge Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/iso_15118_plug_and_charge_process_flow.png)
+
+### Government Incentives for Home Charging at Home Owners Associations
+![Norwegian Government Incentives For Home Charging Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/hoa_energy_incentives_for_home_charging_process_flow.png)
