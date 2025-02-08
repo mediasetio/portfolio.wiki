@@ -70,3 +70,11 @@ Healthcare Service Integrations
 
 ### Tax Technology Pillar 2 Proposed Future State Process Flow
 ![Tax Technology Pillar 2 Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/tech_technology_pillar2_future_state_process.png)
+
+## Uber
+
+### Retail Store and Sales Operations
+
+![Personal Account Activation Process Wireless Carrier](https://github.com/mediasetio/portfolio/blob/main/new_personal_account_activation_pos_process.png)
+
+![Refill Prepaid Minutes Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/replenish_prepaid_minutes_process_flow_wireless_carrier.png)
