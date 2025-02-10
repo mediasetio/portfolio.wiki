@@ -8,5 +8,3 @@
 ## Hawaiian Telecom
 
 ![Use Case Validate Existing Customer](https://github.com/mediasetio/portfolio/blob/main/images/ht_use_case_validate_existing_customer.png)
-
-![Use Case Validate Existing Customer Telecom](https://github.com/mediasetio/portfolio/blob/main/images/validate_existing_customer_use_case_telecom_ht.png)
