@@ -22,7 +22,7 @@ This process ensures that incentive-related issues are addressed in a structured
 
 ![Incentive Management Business Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/AOC_Manage_Incentives_Process_Flow.png)
 
-### WWLP
+### World Wide Licensing and Pricing (WWLP)
 
 ![Requirements Management Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/requirements-management-process-flow.png)
 
