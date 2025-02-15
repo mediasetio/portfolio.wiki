@@ -178,6 +178,13 @@ The HOA receives an electricity bill at the subsidized rate from the energy util
 ![Norwegian Government Incentives For Home Charging Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/hoa_energy_incentives_for_home_charging_process_flow.png)
 
 ### Tax Technology Pillar 2 Proposed Future State Process Flow
+
+In this project, we worked on understanding Pillar 2 global tax guidance and its implications on participating countries, documenting the proposed future-state process for compliance. This process ensures that the Tax, Finance, Legal, and HR teams collaborate with multiple Tax Technology Vendors to meet regulatory requirements.
+
+The process starts when the Tax team receives a Pillar 2 compliance request from the regulator. They select a P2 application and initiate data collection by choosing and sharing templates provided by the Tax Tech Vendor. Each department—Tax, Finance, Legal, and HR—provides relevant data, which is collected and shared with an external advisor for analysis.
+
+The Tax Tech Vendors play a crucial role in managing and recording key input data, calculating compliance metrics, and ensuring the correct filing of the P2 Return. Once the P2 return is prepared and filed, the process concludes with the regulator receiving the submission. This workflow clarifies how different teams and external partners collaborate to comply with Pillar 2 requirements, emphasizing the importance of accurate data collection, analysis, and timely submission.
+
 ![Tax Technology Pillar 2 Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/tech_technology_pillar2_future_state_process.png)
 
 ## T-Mobile
