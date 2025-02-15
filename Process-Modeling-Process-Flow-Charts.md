@@ -169,7 +169,7 @@ If all checks pass, the charging session begins automatically. After charging, t
 
 **Government Subsidy for EV Charging at Housing Associations in Norway**
 
-Our role was to document and map this government subsidy process, providing clear documentation on how rebates are applied for EV charging at Housing Associations (HOAs) in Norway. The goal was to simplify a complex process involving multiple stakeholders, from EV drivers to the government, ensuring transparency and compliance.
+Our role was to document and map this government subsidy process, explaining how rebates are applied for EV charging at Housing Associations (HOAs) in Norway. The goal was to simplify a complex process involving multiple stakeholders, from EV drivers to the government, ensuring transparency and compliance.
 
 The process begins when an EV driver completes a charging session at an HOA. The EV charging platform records the session and calculates the subsidy amount using a specific formula based on the local spot electricity price. The subsidy is reflected on the customer’s receipt as a deduction, showing the reduced rate due to government support.
 
