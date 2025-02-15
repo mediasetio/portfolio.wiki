@@ -15,21 +15,10 @@ The workflow integrates data from various systems, including **SAP, Datamar, COA
 ![Incentives Processing Flow Chart](https://github.com/mediasetio/portfolio/blob/main/OEM2_Process_Incentives_Process_Flow.png)
 
 **Query Management – Manage Incentives Process Overview**
-This process flow details the **Query Management** workflow for managing incentive-related issues in Microsoft’s AOC/LOC/ESA operations. It visualizes how queries raised by ESA (Enterprise Services Advisors) are processed, resolved, and, if necessary, escalated through multiple roles, including Customer Care, Approving PMs, and Finance AP.
 
-As part of the initiative to standardize processes across regional operating centers (ROCs), our team interviewed key process owners and created detailed process flow charts like this one to ensure global alignment in handling queries and escalations.
-
-**Process Overview:**
-Issue Identification and Logging – ESA identifies a problem and logs it using the Customer Logging Tool (CLT).
-Resolution Attempt by Customer Care – The issue is reviewed and resolved if possible. If the issue is resolved, a resolution is sent back to ESA.
-
-Escalation Path Determination – If the issue cannot be resolved, it is escalated to Finance AP for further investigation.
-
-Final Resolution and Closure – Depending on the outcome, a new purchase order (PO) may be issued, and the resolution is sent to all relevant stakeholders.
+This process flow details the Query Management workflow for managing incentive-related issues in Microsoft’s AOC/LOC/ESA operations. It visualizes how queries raised by ESA (Enterprise Services Advisors) are processed, resolved, and, if necessary, escalated through multiple roles, including Customer Care, Approving PMs, and Finance AP.
 
 This process ensures that incentive-related issues are addressed in a structured and consistent manner, reducing delays and improving operational efficiency across Microsoft’s global regions.
-
-
 
 ![Incentive Management Business Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/AOC_Manage_Incentives_Process_Flow.png)
 
