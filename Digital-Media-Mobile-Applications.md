@@ -18,7 +18,7 @@ Our goal was to create an intuitive application that streamlined partner managem
 
 ## Uber
 
-### Driver App Microcopy and UX Content | Tax Forms and Delivery Method Preferences
+### Driver App | Microcopy and UX Content | Tax Forms and Delivery Method Preferences
 
 In this project for Uber, we extended the Driver app to provide driver partners with the option to request their 1099 tax form by mail. By default, all driver-partners who crossed the earnings threshold for their state would automatically receive their 1099 form online. However, if any users wanted to request a paper form sent via mail, they’d have that option within the app. Our role was to shape the navigation while crafting all microcopy and messaging to ensure clarity across different states and driver profiles.
 
