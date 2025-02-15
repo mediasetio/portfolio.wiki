@@ -139,11 +139,21 @@ This process ensures that Uber complies with IRS regulations while giving payees
 
 This diagram represents the end-to-end medical claims processing workflow at a health services integrations company, focusing on managing medical codes and verifying insurance eligibility.
 
-The process begins with the customer providing transport service data and creating a NEMSIS file (a standardized format for EMS data reporting). These documents are transferred and processed by various systems. The RPM team receives and indexes the images before generating a Billing Record ID and parsing the NEMSIS file to create a claim record. The CET team resolves entities, completes medical coding, and checks insurance eligibility. If additional information is needed, a Sweet Addition Work Item is created. Claims undergo quality assurance (QA) before determining the final outcome. Once validated, the system groups claims into ASCII batches for upload, archiving the claims after confirming their upload status.
+The process begins with the customer providing transport service data and creating a NEMSIS file (a standardized format for EMS data reporting). These documents are transferred and processed by various systems. The RPM team receives and indexes the images before generating a Billing Record ID and parsing the NEMSIS file to create a claim record. The CET team resolves entities, completes medical coding, and checks insurance eligibility. 
 
-![Healthcare Claim Entry Process Flow Current State](https://github.com/mediasetio/portfolio/blob/main/images/healthcare_claim_entry_current_state_process_flow_chart.png)
+If additional information is needed, a Sweet Addition Work Item is created. Claims undergo quality assurance (QA) before determining the final outcome. Once validated, the system groups claims into ASCII batches for upload, archiving the claims after confirming their upload status.
 
 ![Healthcare Claim Entry Process Flow Future State](https://github.com/mediasetio/portfolio/blob/main/images/healthcare_claim_entry_future%20_state_process_flow_chart.png)
+
+**Insurance Verification and Claims Entry Process**
+
+This flow chart outlines the insurance verification and claims entry workflow at a health services company, focusing on the steps to process, verify, and prepare claims for submission. The process begins with RPM Docs, where documents from the intake list are indexed and relevant information—such as account numbers and dates of service (DOS)—is entered into the system.
+
+Once indexed, the document’s next step is determined based on its status. It may undergo insurance discovery, verification, billing configuration, or various levels of review (manager or quality). Claims flagged as non-billable or missing documentation are routed accordingly.
+
+After the initial verification and setup, the RPM team sets the account state to "Ready for Entry," moving the claim into the Sweet system for entry and insurance eligibility verification. The workflow concludes by setting a follow-up status for claims requiring further attention, ensuring that no critical steps are missed in the claims process. This streamlined approach improves accuracy and reduces delays in insurance validation and claim submission.
+
+![Healthcare Claim Entry Process Flow Current State](https://github.com/mediasetio/portfolio/blob/main/images/healthcare_claim_entry_current_state_process_flow_chart.png)
 
 ## EV Charging Station Platform
 ### Plug and Charge Process Flow
