@@ -4,6 +4,12 @@
 
 ### GPO
 
+OEM Process Incentives – High-Level Overview
+
+This process documentation effort was part of a larger initiative led by the Microsoft Global Process Office (GPO) to standardize incentive and invoice management processes across regional operating centers, ensuring consistent practices and compliance globally. The flow chart depicts the Prepare Incentive Calculation and Finalize Value stages of incentive management for OEM partners. It illustrates how multiple stakeholders collaborate to calculate and reconcile rebates across global regional operating centers (ROCs) in EMEA, APAC, NA and LATAM.
+
+The workflow integrates data from various systems, including SAP, Datamar, COA and MS Sales, to ensure accuracy in rebate calculation and verification of partner eligibility. Key roles like OEM Finance, CRM IT Services and MS Account Manager coordinate at each step to manage shipment details, royalty reports and calculations.
+
 ![Incentives Processing Flow Chart](https://github.com/mediasetio/portfolio/blob/main/OEM2_Process_Incentives_Process_Flow.png)
 
 ![Incentive Management Business Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/AOC_Manage_Incentives_Process_Flow.png)
