@@ -73,11 +73,9 @@ The PIN is sent via SMS, and the user enters it in the mobile app for authentica
 
 **Register CRU for Premier Online Care (POC) – Process Flow**
 
-Our role here was to create technical documentation around multiple Customer Care BAU processes. In this particular one we focused on the CRU (Corporate Responsibility User) registration process for Premier Online Care (POC), mapping both user actions and system interactions to provide clarity and consistency for internal teams and end-users. This documentation aimed to streamline the onboarding experience and reduce registration issues.
+Our role here was to create technical documentation around multiple **Customer Care BAU** processes. In this particular one we focused on the CRU (Corporate Responsibility User) registration process for Premier Online Care (POC), mapping both user actions and system interactions to provide clarity and consistency for internal teams and end-users. This documentation aimed to streamline the onboarding experience and reduce registration issues.
 
-The process begins with the user clicking the registration link on the POC login page, entering their wireless phone number, and receiving a PIN via SMS. After entering the PIN and submitting customer information, users must accept terms and conditions before completing email verification through a token link sent to their email. Once verified, the user’s registration is activated, and they are granted access to the Premier Online Care portal.
-
-This simplified, high-level process overview helped internal teams understand key registration checkpoints and potential failure points, improving overall process efficiency.
+The process begins with the user clicking the registration link on the POC login page, entering their wireless phone number, and receiving a PIN via SMS. After entering the PIN and submitting customer information, users must accept terms and conditions before completing email verification through a token link sent to their email. Once verified, the user’s registration is activated, and they are granted access to the **Premier Online Care** portal.
 
 ![Resend Verification Email Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/Registration_Resend_Verification_Email_Business_Process_Diagram.png)
 
