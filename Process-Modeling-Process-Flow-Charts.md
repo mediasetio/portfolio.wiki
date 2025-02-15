@@ -25,26 +25,9 @@ This process ensures that incentive-related issues are addressed in a structured
 ### World Wide Licensing and Pricing (WWLP)
 
 **SaaS WWLP Program – Requirements Rationalization** 
-This process flow captures the Requirements Rationalization stage for Microsoft’s SaaS WWLP (Worldwide Licensing and Pricing) program. It documents how different teams collaborate to prioritize, clarify, and align requirements as Microsoft transitioned from traditional software licensing to a Software-as-a-Service (SaaS) model. This shift required streamlining processes across licensing, pricing, and program management functions to improve coordination and delivery of new capabilities.
+Our team worked on this project to document and improve cross-functional collaboration, focusing on how long-term planning, BOSG IT, and various stakeholder groups submitted, rationalized and prioritized enhancement requests for SaaS tools and business processes.
 
-Our team worked on this project to document and improve cross-functional collaboration, focusing on how long-term planning, BOSG IT, and various stakeholder groups submitted, rationalized, and prioritized enhancement requests for SaaS tools and business processes.
-
-**Process Summary**
-Requirement Submission and Prioritization
-
-Teams like Long-Term Planning, BOSG IT, and Regional Operating Centers (ROCs) submit short-term and service requirements.
-OLS Program Management and S+S Product Managers prioritize and analyze these requirements.
-Rationalization and Business Impact Analysis
-
-Product managers are assigned to rationalize and define requirements for their respective areas (e.g., Programs, Licensing, Pricing, Channel, External Stakeholders).
-Business impacts and resource requirements are mapped, and requirement documents are created per capability.
-Clarification and Finalization
-
-JRA (Joint Requirement Analysis) Sessions are conducted to ensure clarity for each capability.
-Requirements are clarified and adjusted as needed, followed by scheduling and obtaining sign-off.
-Release and Communication
-
-Once approved, the new capabilities are prioritized for release, and announcements are made to external stakeholders.
+This process flow captures the **Requirements Rationalization** stage for **Microsoft’s S+S WWLP (Software + Service Worldwide Licensing and Pricing)** program. It documents how different teams collaborate to prioritize, clarify and align requirements as Microsoft transitioned from traditional software licensing to a Software-as-a-Service (SaaS) model. This shift required streamlining processes across licensing, pricing, and program management functions to improve coordination and delivery of new capabilities.
 
 **Project Impact and Role**
 This effort was part of Microsoft’s broader change management initiative during its shift to SaaS. Our team interviewed key stakeholders across licensing, pricing, and product teams to document current processes and recommend improvements. The deliverables helped establish a more consistent and transparent approach to handling requirements, aligning cross-functional teams for smoother SaaS capability delivery.
