@@ -12,8 +12,11 @@ Our goal was to create an intuitive application that streamlined partner managem
 
 ## JCPenney
 
-### Responsive Mobile Application
-![Track Purchases Mobile App Rewards](https://github.com/mediasetio/portfolio/blob/main/images/jcp_mobile_designs_content_track_purchases.png)
+### Loyalty Program Content
+
+In this JCPenney project, our work focused on reimagining the customer loyalty program by creating a fresh content experience that explained the program's benefits and personalized rewards. These screens illustrate various touchpoints within the program, from earning points for purchases to showcasing customized perks like digital rewards and exclusive product offers.
+
+Micro-content was important to ensure customers could easily understand how to participate and maximize their rewards. Each section had its own focus—such as promoting seasonal trends, highlighting rewards milestones, and guiding users to take specific actions like syncing accounts or completing their profiles to earn more points. 
 
 ![Digital Rewards Mobile App](https://github.com/mediasetio/portfolio/blob/main/images/jcp_mobile_designs_content_digital_rewards.png)
 
