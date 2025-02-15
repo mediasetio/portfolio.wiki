@@ -154,7 +154,14 @@ After the initial verification and setup, the RPM team sets the account state to
 ![Healthcare Claim Entry Process Flow Current State](https://github.com/mediasetio/portfolio/blob/main/images/healthcare_claim_entry_current_state_process_flow_chart.png)
 
 ## EV Charging Station Platform
-### Plug and Charge Process Flow
+
+### Plug and Charge Process Flow, 15118 ISO Standard
+
+Our team led the effort to review publicly available information and ISO Plug and Charge standards, producing documentation and process charts to support this new functionality in an EV charging software platform. The Plug and Charge standard allows drivers to charge their electric vehicles (EVs) without needing to manually authenticate or make payments at charging stations. The system handles everything seamlessly once the vehicle is plugged in, simplifying the user experience.
+
+This flow chart outlines the entire process, starting from when a vehicle is manufactured with a PCID (Plug and Charge ID), through the setup of a mobility contract for charging services, and finally to the charging session and payment. The customer buys the EV and requests a mobility contract, which is verified and processed by multiple systems. Once the mobility certificate is confirmed, the customer can plug in their EV at a charging station, and the system checks that the certificate is valid and not revoked.
+
+If all checks pass, the charging session begins automatically. After charging, the system calculates the session's cost, charges the customer's card, and provides an invoice. This process ensures that Plug and Charge is secure, reliable, and seamless for the customer, while adhering to the new ISO standards.
 
 ![ISO 15118 Plug And Charge Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/iso_15118_plug_and_charge_process_flow.png)
 
