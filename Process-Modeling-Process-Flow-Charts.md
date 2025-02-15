@@ -113,6 +113,14 @@ Once service and equipment details are confirmed, additional steps include plant
 
 ## Propertyware
 
+**Contracting and Provisioning – Future State Process Flow (Propertyware)**
+
+This process flow documents the future state for contracting and provisioning at Propertyware, a property management SAAS company. It illustrates how a customer moves from exploring the product with a demo account to purchasing a subscription and completing the onboarding process.
+
+The user journey begins with automated emails and notifications prompting them to express interest in buying. Once they click "I want to buy," the sales team takes over, calling the prospect and collecting details to prepare the subscription agreement. The agreement is sent via Right Signature for electronic signing, after which it’s forwarded to the subscriptions team for billing and account setup.
+
+The process concludes with the customer receiving a verification email, setting up billing information and paying the balance due, at which point the opportunity is officially closed. This flow helped streamline sales and provisioning by integrating systems like Salesforce, Right Signature, and Propertyware, reducing manual work and improving customer experience.
+
 ![Contracting and Provisioning Process Flow Property Management](https://github.com/mediasetio/portfolio/blob/main/images/Contracting_and_Provisioning_Process_Flow_Property_Management.png)
 
 ## T-Mobile
