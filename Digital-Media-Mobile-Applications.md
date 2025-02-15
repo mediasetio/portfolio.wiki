@@ -4,6 +4,10 @@
 
 ### Responsive Mobile Web Application
 
+In this project for American Express Global Corporate Payments (GCP), we worked on designing and refining the Partner Portal to manage relationships with AMEX’s business partners. These partners played a key role in promoting and offering AMEX’s corporate payment solutions globally.
+
+Our goal was to create an intuitive application that streamlined partner management tasks while providing relevant content. We led the effort with Content Strategy and UX Writing to craft user-centric content for each step of the partner management experience with clarity and consistency in tone. We worked on structuring the portal to explain the AMEX value proposition, monitor partnership status, support common partner workflows, e.g. adding new partners, managing user access and tracking approvals or rejections.
+
 ![AMEX Responsive Mobile Web Application](https://github.com/mediasetio/portfolio/blob/main/images/amex_partner_portal_responsive_mobile_application.png)
 
 ## JCPenney
