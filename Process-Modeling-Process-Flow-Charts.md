@@ -42,6 +42,7 @@ This process flow focuses on the Planning and Execution stage for **Microsoft’
 ### AdWords Marketing
 
 **Google AdWords 00 Voucher Redeeming Process – Current State**
+
 As part of Google’s Co-Marketing initiative, our team was tasked with documenting and improving the partner-driven voucher redemption process. We conducted stakeholder interviews, explored the process firsthand and documented what we discovered. Based on these insights, we provided recommendations for process improvement to create a smoother, more user-friendly experience for voucher redemption. Our findings and recommendations helped identify and document friction points and improve the overall user journey and communication flow between partner sites and Google’s services.
 
 The process flow diagram below outlines the current state of the Google AdWords $100 Voucher Redeeming Process for prospects visiting through a Netfirms partner site. The diagram illustrates the step-by-step journey prospects take to redeem a promotional offer, highlighting the interactions between Prospects, Partner Sites, Google Sites and Google AdWords systems.
