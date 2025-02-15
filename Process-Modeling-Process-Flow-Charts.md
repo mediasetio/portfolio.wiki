@@ -59,6 +59,14 @@ Eligibility checks are automated at an early stage, ensuring that only eligible 
 
 ## AT&T Wireless
 
+This flow chart illustrates the Registration Process for a 3G Wireless Device at AT&T Wireless, specifically for setting up a 3G Microcell using a mobile app. The process guides users through entering their credentials, authenticating their identity, and registering their device, with various back-end systems facilitating verification and authentication.
+
+Our role was to create technical documentation that illustrated how the 3G Microcell registration process worked, detailing the user journey and back-end system interactions to ensure clarity and consistency across teams.
+
+The user journey begins with opening the wireless device app and entering the CTN (Cellular Telephone Number). Once the number is submitted, the system verifies the account type through the CCR LDAP and MAG systems. Non-premier accounts undergo further authentication using T-GUARD for username and password verification. Upon successful verification, the user is prompted to request a PIN for security.
+
+The PIN is sent via SMS, and the user enters it in the mobile app for authentication. The system validates the PIN, and a cookie is placed on the device for storing the PIN, ensuring a seamless future experience. Finally, the 3G Microcell profile is established, and the device registers to the 3G Microcell tower, completing the process.
+
 ![Registration Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/3G_Microcell_Registration_Process_Flow.png)
 
 ![Business Process Overview High Level Flow](https://github.com/mediasetio/portfolio/blob/main/images/Business_Process_Overview_Flow_Chart_Diagram.png)
