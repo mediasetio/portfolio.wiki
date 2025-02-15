@@ -16,7 +16,7 @@ The workflow integrates data from various systems, including **SAP, Datamar, COA
 
 **Query Management – Manage Incentives Process Overview**
 
-This process flow details the Query Management workflow for managing incentive-related issues in Microsoft’s AOC/LOC/ESA operations. It visualizes how queries raised by ESA (Enterprise Services Advisors) are processed, resolved, and, if necessary, escalated through multiple roles, including Customer Care, Approving PMs, and Finance AP.
+This process flow below details the **Query Management** workflow for managing incentive-related issues in Microsoft’s AOC/LOC/ESA operations. It visualizes how queries raised by ESA (Enterprise Services Advisors) are processed, resolved, and, if necessary, escalated through multiple roles, including **Customer Care, Approving PMs, and Finance AP**.
 
 This process ensures that incentive-related issues are addressed in a structured and consistent manner, reducing delays and improving operational efficiency across Microsoft’s global regions.
 
