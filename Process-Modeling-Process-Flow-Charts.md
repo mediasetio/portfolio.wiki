@@ -166,6 +166,15 @@ If all checks pass, the charging session begins automatically. After charging, t
 ![ISO 15118 Plug And Charge Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/iso_15118_plug_and_charge_process_flow.png)
 
 ### Government Incentives for Home Charging at Home Owners Associations
+
+**Government Subsidy for EV Charging at Housing Associations in Norway**
+
+Our role was to document and map this government subsidy process, providing clear documentation on how rebates are applied for EV charging at Housing Associations (HOAs) in Norway. The goal was to simplify a complex process involving multiple stakeholders, from EV drivers to the government, ensuring transparency and compliance.
+
+The process begins when an EV driver completes a charging session at an HOA. The EV charging platform records the session and calculates the subsidy amount using a specific formula based on the local spot electricity price. The subsidy is reflected on the customer’s receipt as a deduction, showing the reduced rate due to government support.
+
+The HOA receives an electricity bill at the subsidized rate from the energy utility, which calculates the rebate and applies it to their account. The utility company forwards the necessary data to the government to warrant the rebate. The Norwegian government then reviews the bill and processes the rebate, ensuring that the HOA benefits from the discounted electricity rate for EV charging.
+
 ![Norwegian Government Incentives For Home Charging Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/hoa_energy_incentives_for_home_charging_process_flow.png)
 
 ### Tax Technology Pillar 2 Proposed Future State Process Flow
