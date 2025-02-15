@@ -135,7 +135,11 @@ This process ensures that Uber complies with IRS regulations while giving payees
 
 ![B-Notice Proposed Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_B-Notice_Proposed_Process_Flow.jpeg)
 
-Healthcare Service Integrations
+### Medical Claims Processing – Healthcare Systems Integrations
+
+This diagram represents the end-to-end medical claims processing workflow at a health services integrations company, focusing on managing medical codes and verifying insurance eligibility.
+
+The process begins with the customer providing transport service data and creating a NEMSIS file (a standardized format for EMS data reporting). These documents are transferred and processed by various systems. The RPM team receives and indexes the images before generating a Billing Record ID and parsing the NEMSIS file to create a claim record. The CET team resolves entities, completes medical coding, and checks insurance eligibility. If additional information is needed, a Sweet Addition Work Item is created. Claims undergo quality assurance (QA) before determining the final outcome. Once validated, the system groups claims into ASCII batches for upload, archiving the claims after confirming their upload status.
 
 ![Healthcare Claim Entry Process Flow Current State](https://github.com/mediasetio/portfolio/blob/main/images/healthcare_claim_entry_current_state_process_flow_chart.png)
 
