@@ -97,7 +97,7 @@ The process begins with the AT&T Sales Rep submitting a CSV file with user detai
 
 **Vacation Service Order Process – Frontier**
 
-More documentation work in telecom landline world. Here we captured a series of service orders, including in this case the Vacation Service Order process, focusing on how customer accounts are updated when they temporarily suspend services while on vacation. This process varies by state and includes multiple touch points for verifying service availability, updating billing information, and reviewing discounted features with customers.
+More documentation work in telecom landline world. We captured a series of service orders at **Frontier Communications**, including in this case the Vacation Service Order process, focusing on how customer accounts are updated when they temporarily suspend services while on vacation. This process varies by state and includes multiple touch points for verifying service availability, updating billing information, and reviewing discounted features with customers.
 
 The flow begins by validating the availability of vacation service, followed by updating billing and customer contact details. Depending on the service type, additional steps include completing calling card details, verifying equipment and internet status, and ensuring work schedules are correctly set in the system. The process concludes with updating the service order to reflect the temporary status. This documentation helped clarify complex rules and identified opportunities for a future-state process that simplifies scheduling for customer return dates.
 
