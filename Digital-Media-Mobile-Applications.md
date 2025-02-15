@@ -2,7 +2,7 @@
 
 ## AMEX
 
-### Responsive Mobile Web Application
+### Content Development for a Mobile Web Application
 
 In this project for American Express Global Corporate Payments (GCP), we worked on designing and refining the Partner Portal to manage relationships with AMEX’s business partners. These partners played a key role in promoting and offering AMEX’s corporate payment solutions globally.
 
