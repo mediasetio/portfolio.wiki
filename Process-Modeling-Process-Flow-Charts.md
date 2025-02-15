@@ -69,8 +69,6 @@ The PIN is sent via SMS, and the user enters it in the mobile app for authentica
 
 ![Registration Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/3G_Microcell_Registration_Process_Flow.png)
 
-![Business Process Overview High Level Flow](https://github.com/mediasetio/portfolio/blob/main/images/Business_Process_Overview_Flow_Chart_Diagram.png)
-
 **Register CRU for Premier Online Care (POC) – Process Flow**
 
 Our role here was to create technical documentation around multiple **Customer Care BAU** processes. In this particular one we focused on the CRU (Corporate Responsibility User) registration process for Premier Online Care (POC), mapping both user actions and system interactions to provide clarity and consistency for internal teams and end-users. This documentation aimed to streamline the onboarding experience and reduce registration issues.
