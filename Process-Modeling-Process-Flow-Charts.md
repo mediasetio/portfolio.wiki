@@ -85,6 +85,12 @@ This flow chart shows the **Email Reminder Process for New Premier Online Care (
 
 ![Email Reminder New Users Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/Email_Reminder_Flow_New_Users.png)
 
+**Bulk Registration for Premier – Process Flow**
+
+Our role was to author technical documentation outlining business care processes, including the Bulk Registration Process for Premier, which allows AT&T Sales Reps to create multiple Corporate Responsibility User (CRU) accounts simultaneously using an automated script. It ensures a scalable and efficient way to onboard large groups of users.
+
+The process begins with the AT&T Sales Rep submitting a CSV file with user details (first name, last name, email and employee group info). The Profile Team uploads this spreadsheet to the PCC system, where a script is executed to auto-generate login IDs for each user. Once generated, the system sends a verification email and temporary password to the new users, who in turn follow the steps to log in to the Premier portal, create a new password. This bulk registration process enables the creation of 50 or more users at a time.
+
 ![Bulk Registration Process](https://github.com/mediasetio/portfolio/blob/main/images/bulk-registration-process-flow.png)
 
 ## Frontier
