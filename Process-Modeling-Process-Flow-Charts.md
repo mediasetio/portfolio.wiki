@@ -77,6 +77,10 @@ Our role here was to create technical documentation around multiple **Customer C
 
 The process begins with the user clicking the registration link on the POC login page, entering their wireless phone number, and receiving a PIN via SMS. After entering the PIN and submitting customer information, users must accept terms and conditions before completing email verification through a token link sent to their email. Once verified, the user’s registration is activated, and they are granted access to the **Premier Online Care** portal.
 
+**Email Reminder Process for New Premier Online Care (POC) Users**
+
+This flow chart shows the **Email Reminder Process for New Premier Online Care (POC) Users** who registered but never logged in. The process starts with identifying users in a “pending” status for 30 to 60 days. These users receive an automated email containing their username and a temporary password. Upon receiving the email, they click the token link to access the POC portal and complete their registration by creating a new password, selecting a secret question, and entering their postal address. The process ensures that new users are reminded and guided to activate and finalize their POC registration.
+
 ![Resend Verification Email Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/Registration_Resend_Verification_Email_Business_Process_Diagram.png)
 
 ![Email Reminder New Users Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/Email_Reminder_Flow_New_Users.png)
