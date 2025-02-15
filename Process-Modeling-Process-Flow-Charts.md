@@ -203,6 +203,13 @@ The final steps involve inputting key device information (IMEI, SIM, SKU), displ
 
 ![Personal Account Activation Process Wireless Carrier](https://github.com/mediasetio/portfolio/blob/main/new_personal_account_activation_pos_process.png)
 
+**Replenish Pre-paid Minutes in MTR**
+
+This process flow outlines how pre-paid customers at T-Mobile can replenish their minutes in retail stores using the Mobile Transaction Router (MTR) system. The goal is to simplify and streamline the process for both customers and sales representatives.
+
+The process begins by determining the amount the customer wants to add, with pre-defined denominations of $10, $25, $50, and $100. After obtaining the customer’s phone number, minutes can be applied directly to the account (D2A) if the customer opts for it. This avoids the need for the customer to call customer service or use a PIN for manual activation.
+
+Once payment is tendered, a receipt is generated. If D2A is used, the receipt will not include the PIN or phone number for manual replenishment. For other cases, the receipt contains a PIN and customer support number for activating the added balance. This flow ensures accurate and efficient replenishment while offering a more convenient experience for pre-paid customers.
 
 ![Refill Prepaid Minutes Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/replenish_prepaid_minutes_process_flow_wireless_carrier.png)
 
