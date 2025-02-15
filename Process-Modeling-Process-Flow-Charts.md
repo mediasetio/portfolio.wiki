@@ -125,7 +125,13 @@ The process concludes with the customer receiving a verification email, setting 
 
 ## Uber
 
-### B-Notice Proposed Process Flow
+**Uber – B-Notice Proposed Process Flow - Overview**
+
+This flow chart illustrates the B-Notice process at Uber, required by the IRS to handle mismatches between payee information (Name and Taxpayer Identification Number or TIN) on Uber’s records and government records. The process starts with Uber filing 1099 information returns with the IRS. If the IRS identifies a mismatch, a CP2100 Notification is sent to Uber.
+
+Upon receiving the notification, Uber verifies whether the discrepancy is due to an internal processing or submission error. If it’s not an internal issue, Uber sends a B-Notice and W-9 form to the payee to correct and certify their information. If this is the first notification, payees must return a certified W-9 within 30 business days. For a second notification within a three-year period, additional verification steps are required, such as submitting a Social Security card or IRS 147C letter. Failing to meet these requirements triggers backup withholding on payments to the payee.
+
+This process ensures that Uber complies with IRS regulations while giving payees multiple opportunities to resolve mismatches and avoid withholding.
 
 ![B-Notice Proposed Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_B-Notice_Proposed_Process_Flow.jpeg)
 
