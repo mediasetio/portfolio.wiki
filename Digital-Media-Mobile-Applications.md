@@ -28,6 +28,12 @@ The flow begins in the Account section of the Driver app, where drivers can navi
 
 ![Tax Form Delivery Method Selection Digital or Mail Uber Driver App Mockups](https://github.com/mediasetio/portfolio/blob/main/images/delivery-method-tax-forms-uber-driver-app-mockup.png)
 
+**Digital W9 Tax Form in Driver App**
+
+At Uber, we developed a digital version of the IRS Substitute W-9 form to address data quality issues resulting from collecting unvalidated tax info from driver partners. Previously, Uber collected Social Security Numbers (SSNs) and Employer Identification Numbers (EINs) without enforcing proper formatting checks, leading to incomplete or incorrect tax records. The new digital W-9 form was designed to enforce strict validation rules for input fields, ensuring the accuracy and integrity of tax data. 
+
+We modeled the form closely after the official IRS W-9, guiding users through a step-by-step process to submit all required information, including tax classification, full name, SSN and address. We authored clear and user friendly content to explain each step, the purpose of the form and the legal meaning of the certification, helping partners understand backup tax withholding risks if their tax data was inaccurate.
+
 ![W9 Tax Form in Driver App 3 Step Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_Driver_App_3_Step_W9_Form_Driver_App.png)
 
 ## UX Writing, User Communication
