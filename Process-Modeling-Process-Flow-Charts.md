@@ -33,6 +33,8 @@ This effort was part of Microsoft’s broader change management initiative durin
 
 ![Requirements Management Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/requirements-management-process-flow.png)
 
+This process flow focuses on the Planning and Execution stage for **Microsoft’s SaaS and Software + Services (S+S)** business model. It outlines how strategic business planning, new service ideation, and cross-departmental approvals lead to the development of service roadmaps and business proposals. This stage is critical for aligning Microsoft’s long-term strategy with operational execution and ensuring new services are thoroughly vetted before implementation.
+
 ![Planning Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/planning-and-execution-flow-chart.png)
 
 ## Google
