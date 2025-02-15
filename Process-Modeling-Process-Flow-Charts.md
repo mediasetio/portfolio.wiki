@@ -189,18 +189,27 @@ The Tax Tech Vendors play a crucial role in managing and recording key input dat
 
 ## T-Mobile
 
-**Defect Resolution with Test Director**
+### Retail Store and Sales Operations
 
 When Deutsche Telekom first set up their business in the U.S., they acquired several local carriers. To standardize retail operations and develop a new point-of-sale (POS) system, we documented key current state processes related to the customer experience across all 1,200 retail stores nationwide. The goal was to build a system that aligned with local business requirements while ensuring consistency. For testing, we established a process that coordinated all technology and support vendors, focusing on triaging and filing defects for resolution by the IT teams, ensuring a structured and efficient approach to issue management.
+
+**New Personal Account Activation – Retail Store and Sales Operations (T-Mobile)**
+
+This diagram documents the new personal account activation process at T-Mobile retail stores, focusing on how sales representatives help customers set up new accounts, port in phone numbers, and choose rate plans and devices. The goal of this documentation was to map out the customer onboarding process and provide feedback on system improvements to simplify the workflow for retail employees.
+
+The process starts with selecting "New Personal Account" and entering customer information, where the system pulls the customer's credit details automatically. The representative then assists in porting the customer's number, selecting a rate plan, and adding bolt-on features like data packages or additional lines. Next, they calculate the tax base (PPU – Primary Place of Use), ensuring the customer is charged correctly based on their location.
+
+The final steps involve inputting key device information (IMEI, SIM, SKU), displaying all customer details for review, signing the activation contract, and executing the purchase. Along the way, the system provides real-time feedback to minimize errors, automate eligibility checks, and ensure a smooth activation process. This workflow highlights opportunities for improving automation, reducing manual steps, and making the system more user-friendly for retail employees.
+
+![Personal Account Activation Process Wireless Carrier](https://github.com/mediasetio/portfolio/blob/main/new_personal_account_activation_pos_process.png)
+
+
+![Refill Prepaid Minutes Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/replenish_prepaid_minutes_process_flow_wireless_carrier.png)
+
+**Defect Resolution with Test Director**
 
 This flow chart documents the defect resolution process at T-Mobile using Test Director. It outlines how defects identified during testing are tracked, assigned, and resolved. The process starts with the UAT Tester identifying and logging a defect in Test Director. The defect is reviewed by Business Analysts (BAs) and assigned to the appropriate developer for resolution.
 
 The developer addresses the defect and updates the status to "Fixed in Development" after completing the code changes. Once the fix is deployed through a code drop, regression testing is performed to ensure the defect is resolved. If the defect is fixed, it is closed; otherwise, it is reopened for further investigation and resolution. This process ensures clear accountability and traceability, aligning all teams involved in defect management.
 
 ![Defect Resolution Process Flow Test Director](https://github.com/mediasetio/portfolio/blob/main/images/defect-resolution-process-flow-telecom.png)
-
-### Retail Store and Sales Operations
-
-![Personal Account Activation Process Wireless Carrier](https://github.com/mediasetio/portfolio/blob/main/new_personal_account_activation_pos_process.png)
-
-![Refill Prepaid Minutes Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/replenish_prepaid_minutes_process_flow_wireless_carrier.png)
