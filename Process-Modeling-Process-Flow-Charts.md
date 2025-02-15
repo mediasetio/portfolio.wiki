@@ -49,6 +49,12 @@ The process flow diagram below outlines the current state of the Google AdWords 
 
 ![Google Adwords Marketing Voucher Redeeming Process Current](https://github.com/mediasetio/portfolio/blob/main/images/google_adwords_marketing_voucher_redeeming_process_current_state.png)
 
+This future state flow chart shows our proposed improvements to the Google AdWords $100 voucher redemption process, addressing the challenges identified in the current process. The new process streamlines the user journey by introducing a centralized Universal AdWords Landing Page, replacing multiple partner-specific entry points. Users now start from the same page, making the process more consistent and easier to manage.
+
+Eligibility checks are automated at an early stage, ensuring that only eligible users proceed. The system verifies key criteria such as country, new user status, and email formatting. If the user is ineligible, they receive a clear message explaining why and offering guidance on next steps. For eligible users, the process continues smoothly with fewer manual interventions.
+
+A significant improvement is the introduction of a representative-assisted signup path. In cases where users need help, representatives can retrieve promo codes through the ETO system, ensuring faster and more reliable support. Billing integration has also been enhanced to validate and apply promo codes only after billing is complete, reducing errors and ensuring compliance with business rules.
+
 ![Google Adwords Marketing Voucher Redeeming Process Future](https://github.com/mediasetio/portfolio/blob/main/images/google_adwords_marketing_voucher_redeeming_process_future_state.png)
 
 ## AT&T Wireless
