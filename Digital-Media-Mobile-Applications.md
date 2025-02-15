@@ -1,4 +1,4 @@
-# In-App Microcopy
+# In-App Microcopy and UX Writing
 
 ## AMEX
 
@@ -36,9 +36,8 @@ We modeled the form closely after the official IRS W-9, guiding users through a 
 
 ![W9 Tax Form in Driver App 3 Step Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_Driver_App_3_Step_W9_Form_Driver_App.png)
 
-## UX Writing, User Communication
+## User Communication
 
-### Tap States
-Driver App → W9 in Driver App
+### Tap States | In App Messaging Content
 
 ![User Communication Tap States Uber Driver App](https://github.com/mediasetio/portfolio/blob/main/images/User_Communication_Tap_States_Uber_Driver_App_3.png)
