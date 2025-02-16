@@ -44,6 +44,10 @@ We focused on creating intuitive, user-centric content that guided partners thro
 
 ### Content Writing and Editing | Partner Portal
 
+For the Uber Driver Partner Portal, our role focused on developing a content strategy that helped drivers understand tax compliance obligations and how to avoid potential tax withholdings. We focused on clear, actionable messaging to educate users about the consequences of inaccurate tax information—namely, a 24% backup withholding on their earnings—while guiding them on how to fix it.
+
+We crafted all content for the user interface, including alerts, instructional text, navigation labels and upload prompts, helping users without tax background follow the steps to update their tax information. Messaging included detailed explanations of IRS requirements and specific document upload instructions, like submitting an SSN card or an EIN Verification Letter.
+
 ![Upload EIN Verification Letter Warning and UI](https://github.com/mediasetio/portfolio/blob/main/images/Upload_EIN_Verification_Letter_Manage_Documents_Mockup.png)
 
 ## Uber Eats
