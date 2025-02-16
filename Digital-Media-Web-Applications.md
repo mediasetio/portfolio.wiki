@@ -44,7 +44,7 @@ We focused on creating intuitive, user-centric content that guided partners thro
 
 ### Content Writing and Editing | Partner Portal
 
-For the Uber Driver Partner Portal, our role focused on writing statement of fact type content, without providing any tax advice, that still helped drivers understand their compliance obligations and how to avoid potential tax withholdings. We focused on clear messaging to educate users about the consequences of inaccurate tax information - namely, a 24% backup withholding on their earnings - while guiding them on how to fix it.
+For the Uber Driver Partner Portal, our role focused on writing statement-of-fact type content, without providing any tax advice, that still helped drivers understand their compliance obligations and how to avoid potential tax withholdings. We focused on clear messaging to educate users about the consequences of inaccurate tax info - namely, a 24% backup withholding on their earnings - guiding them on how to fix it.
 
 We crafted all content for the user interface, including alerts, instructional text, navigation labels and upload prompts, helping users without tax background follow the steps to update their tax information. Messaging included detailed explanations of IRS requirements and specific document upload instructions, like submitting an SSN card or an EIN Verification Letter.
 
