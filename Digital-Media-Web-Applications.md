@@ -24,6 +24,10 @@ Sampi evolved from a simple email repository into a robust performance visualiza
 
 ### Narrative Development | Trinity
 
+We helped Google develop an internal application called Trinity to promote key company values and increase employee engagement. The portal featured gamified elements like badges that Googlers could earn for achievements and milestones, along with performance tracking and recognition features.
+
+Our role included content creation and messaging strategy for the portal’s user interface, ensuring consistency with Google’s internal communication style. I authored copy for badge descriptions, achievement announcements, call-to-action buttons, and interactive tiles like "Trophy Case," "Moments," and "Big Ideas." The goal was to deliver engaging and motivating content that felt both personalized and aligned with Google's culture, enhancing participation while encouraging recognition among peers.
+
 ![Employee Engagement Enterprise Application](https://github.com/mediasetio/portfolio/blob/main/images/trinity_internal_enterprise_web_application.png)
 
 ## American Express 
