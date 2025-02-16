@@ -1,7 +1,6 @@
 # Digital Media
 ### [Mobile Applications](Digital-Media-Mobile-Applications)
 ### [Web Applications](Digital-Media-Web-Applications)
-### [Messaging](Digital-Media-Messaging)
 
 # Print Media
 ### [Financial Documentation](Print-Media-Financial-Documentation)
