@@ -1,6 +1,6 @@
 ## Uber
 
-### Content Strategy and UX Writing | Tax Summaries
+### Content Writing and Editing | Tax Summaries
 
 Our work on Uber’s Tax Summary feature focused on crafting clear and actionable content to help driver and delivery partners access their tax-related documents with ease. Historically, partners struggled to locate and download critical tax forms like 1099s and annual summaries, resulting in increased support calls and decreased partner satisfaction. We took a content-first approach, shaping the messaging to guide users on how to access, understand, and share their earnings and tax summaries directly from the Driver App.
 
@@ -14,7 +14,10 @@ Beyond improving partner confidence, these enhancements had a broader impact. In
 
 ![Uber Tax Summary Mockup FPO p3-4](https://github.com/mediasetio/portfolio/blob/main/images/uber-au-tax-summary-fpo-p3-4.png)
 
-### U.S. 1099 Tax Forms for Filing Tax Returns, Driver Partners
+## Uber 
+
+### Content Strategy and UX Writing | Driver App
+
 ![1099 Tax Forms In Uber Driver App Content Mockup](https://github.com/mediasetio/portfolio/blob/main/images/1099_tax_forms_in_driver_app_uber.png)
 
 ### Belgium Tax Documents in Driver App, Rides, Driver Partners
