@@ -8,7 +8,7 @@
 
 ## Google
 
-### UX Copywriting and Editing | SAMPI | Email Performance Analytics
+### UX Copywriting | SAMPI | Email Performance Analytics
 
 ![Email Campaign Performance Analytics Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi-email-performance_analytics_campaigns_web_application.png)
 
