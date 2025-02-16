@@ -65,5 +65,3 @@ Our role included content creation and messaging strategy for the portal’s use
 ### Content Strategy | Loyalty Programs
 
 ![Ecommerce home hero image and loyalty card](https://github.com/mediasetio/portfolio/blob/main/images/jcp_points_my_rewards_web_desktop.png)
-
-![Online retail loyalty rewards card and points balance](https://github.com/mediasetio/portfolio/blob/main/images/jcp_points_history_and_balance_web_desktop.png)
