@@ -11,3 +11,5 @@
 ### Training Creators to Grow Subscriber Base
 
 ![YouTube Creator Academy Case Study Excerpt](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_case_study.png)
+
+![YouTube Creator Academy Course Builder Web Application](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_home_web_application.png)
