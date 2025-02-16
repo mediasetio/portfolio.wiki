@@ -10,6 +10,12 @@
 
 ### UX Copywriting | Sampi
 
+We helped Google Product Marketing Managers (PMMs) manage creative assets and performance data for their email campaigns across various products like AdWords, Maps, Google Play and Android.
+
+Our role focused heavily on content development and messaging strategy for the eRepo platform, later rebranded to Sampi, to ensure that users could intuitively access, analyze, and track the performance of email campaigns. I authored user interface content, including labels, buttons, navigation items, dropdown filters, and user messages, aligning them with Google’s style guide. This included crafting actionable language for key performance metrics and thresholds, allowing users to quickly identify high and low performing campaigns.
+
+Sampi evolved from a simple email repository into a robust performance visualization tool. The app presented visual summaries and metrics such as open rates, click rates, and opt-out percentages with real-time filters and thresholds. We expanded the system to include date range selectors, CSV export options and performance comparisons by country and language. This made it easy for PMMs to track campaign performance visually, highlight success metrics, and share insights with colleagues.
+
 ![Email Campaign Performance Analytics Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi-email-performance_analytics_campaigns_web_application.png)
 
 ![Email Analytics Home Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi_email_performance_analytics_web_application_home.png)
