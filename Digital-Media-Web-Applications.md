@@ -1,6 +1,6 @@
 ## YouTube 
 
-### Content Development | YouTube Creator Academy 
+### Content Development | Creator Academy 
 
 ![YouTube Creator Academy Course Builder Web Application](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_home_web_application.png)
 
@@ -8,7 +8,7 @@
 
 ## Google
 
-### UX Copywriting | Google Sampi
+### UX Copywriting | Sampi
 
 ![Email Campaign Performance Analytics Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi-email-performance_analytics_campaigns_web_application.png)
 
@@ -20,7 +20,7 @@
 
 ## American Express 
 
-### Content Management | AMEX GCP | Partner Referral Management
+### Content Management | GCP Partner Portal
 
 ![Partner Portal Home Hero and Overview](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_home_hero.png)
 
@@ -28,13 +28,13 @@
 
 ## Uber 
 
-### Content Writing and Editing | Uber Fintech | Tax and Compliance
+### Content Writing and Editing | Partner Portal
 
 ![Upload EIN Verification Letter Warning and UI](https://github.com/mediasetio/portfolio/blob/main/images/Upload_EIN_Verification_Letter_Manage_Documents_Mockup.png)
 
 ## Uber Eats
 
-### Content Writing and Editing | Tax Documentation Management
+### Content Writing and Editing | Restaurant Manager
 
 ![Uber Eats Restaurant Manager Dashboard](https://github.com/mediasetio/portfolio/blob/main/images/uber_eats_restaurant_manager_left_nav_entry_point.png)
 
