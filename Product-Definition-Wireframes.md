@@ -41,7 +41,7 @@ The Creator Academy became a go-to resource for YouTube creators, offering self-
 
 ### Genentech (Roche)
 
-**Optimizing MSL Resource Allocation with Genentech**
+**Optimizing MSL Resource Allocation with Genentech | Data Visualization**
 
 Genentech needed a strategic solution to allocate its small team of Medical Science Liaisons (MSLs) effectively across states and focus areas related to specific treatments and molecules still in development. MSLs require a rare mix of medical expertise and field experience, making it crucial to focus their limited resources where they could make the most impact.
 
