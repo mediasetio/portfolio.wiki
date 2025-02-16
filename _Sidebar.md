@@ -12,13 +12,13 @@
 ### [Wireframes](Product-Definition-Wireframes)
 ### [Use Cases](Product-Definition-Use-Cases)
 ### [Narratives](Product-Definition-Narratives)
-### [Copy Decks](Product-Definition-Copy-Decks)
 ### [Templates](Product-Definition-Templates)
 
 # Quality Assurance
 ### [UAT Documentation](Quality-Assurance-UAT-Documentation)
 
 # Product Documentation
+### [Copy Decks](Product-Definition-Copy-Decks)
 ### [User Guides](Product-Documentation-User-Guides)
 ### [Case Studies](Product-Documentation-Case-Studies)
 ### [Release Notes](Product-Documentation-Release-Notes)
