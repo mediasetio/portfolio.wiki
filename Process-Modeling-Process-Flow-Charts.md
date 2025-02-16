@@ -14,14 +14,6 @@ The workflow integrates data from various systems, including **SAP, Datamar, COA
 
 ![Incentives Processing Flow Chart](https://github.com/mediasetio/portfolio/blob/main/OEM2_Process_Incentives_Process_Flow.png)
 
-**Query Management – Manage Incentives Process Overview**
-
-This process flow below details the **Query Management** workflow for managing incentive-related issues in Microsoft’s AOC/LOC/ESA operations. It visualizes how queries raised by ESA (Enterprise Services Advisors) are processed, resolved, and, if necessary, escalated through multiple roles, including **Customer Care, Approving PMs, and Finance AP**.
-
-This process ensures that incentive-related issues are addressed in a structured and consistent manner, reducing delays and improving operational efficiency across Microsoft’s global regions.
-
-![Incentive Management Business Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/AOC_Manage_Incentives_Process_Flow.png)
-
 ### World Wide Licensing and Pricing (WWLP)
 
 **SaaS WWLP Program – Requirements Rationalization** 
