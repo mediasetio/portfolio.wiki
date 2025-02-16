@@ -44,6 +44,8 @@ We modeled the form closely after the official IRS W-9, guiding users through a 
 
 ![W9 Tax Form in Driver App 3 Step Flow](https://github.com/mediasetio/portfolio/blob/main/images/Uber_Driver_App_3_Step_W9_Form_Driver_App.png)
 
+## Uber
+
 ### Messaging Content | Tap States
 
 In this project at Uber, I focused on designing and authoring all tap state content within the digital W-9 tax form flow. These tap states were displayed when users tapped on "i" info icons or specific links — offering additional explanations, definitions and contextual guidance to help clarify key tax related concepts. The goal was to help users complete the process independently, minimizing confusion and reducing support requests to Uber’s customer service centers.
