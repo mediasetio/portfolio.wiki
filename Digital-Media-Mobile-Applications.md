@@ -51,6 +51,3 @@ In this project at Uber, I focused on designing and authoring all tap state cont
 Each tap state served as a micro-touchpoint in the user experience, carefully crafted to improve continuity and user satisfaction. For instance, tapping on the "Purpose of Form" revealed a detailed explanation of why the W-9 form was necessary, modeled after IRS guidelines, while tapping "Social Security Number" provided instructions on how to update their SSN if needed. This in-app messaging helped address common questions at the right moment in the process. These seemingly small touches were instrumental in reducing friction and increasing form completion rates.
 
 ![User Communication Tap States Uber Driver App](https://github.com/mediasetio/portfolio/blob/main/images/User_Communication_Tap_States_Uber_Driver_App_3.png)
-
-### W9 In-App Content
-![In App Content W9 Tax Form Uber Driver App](https://github.com/mediasetio/portfolio/blob/main/images/w9-in-app-content-uber-driver-app.png)
