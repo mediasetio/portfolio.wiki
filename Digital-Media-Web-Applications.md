@@ -54,6 +54,10 @@ We crafted all content for the user interface, including alerts, instructional t
 
 ### Content Writing and Editing | Restaurant Manager
 
+In the Uber Eats Restaurant Manager Portal project, we focused on extending the portal’s capabilities to include tax document hosting for restaurant partners. Historically, Uber relied on mailing tax forms and providing temporary download links via email, which often expired quickly. This led to high support call volumes from partners requesting access to their tax documents.
+
+Our role was to create content strategy and user  messaging to inform restaurant partners about the new permanent repository for tax forms. We authored all user interface content, including navigation, tax topics and system messages. Easy access to prior-year tax documents directly within the portal not only reduced support call volume significantly but also improved overall customer satisfaction. Partners could now retrieve their tax summaries and 1099 forms for multiple years at their convenience.
+
 ![Uber Eats Restaurant Manager Tax Documents Forms and Summaries](https://github.com/mediasetio/portfolio/blob/main/images/uber_eats_restaurant_manager_tax_documents.png)
 
 # Healthcare Systems Integrations
