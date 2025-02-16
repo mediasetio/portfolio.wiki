@@ -65,7 +65,7 @@ The wireframes and early design drafts helped us shape the final content structu
 
 ## Propertyware
 
-### Account Management
+### Account and Subscription Management
 
 The Propertyware project focused on Account and Service Preferences improving self-service capabilities for property management companies managing their subscription plans. The goal was to offer users full control over their subscription options—allowing them to adjust licenses, storage capacity, and add-on services such as Call Tracking and Pro Listings—all while providing clear pricing visibility.
 
