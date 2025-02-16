@@ -51,9 +51,9 @@ The dashboard became a critical tool for optimizing resource allocation. MSLs co
 
 ![Wireframe Sentiment Analysis](https://github.com/mediasetio/portfolio/blob/main/images/wireframe_sentiment_analysis_dashboard.png)
 
-### Microsoft AdCenter
+### Microsoft
 
-**adCenter Change History | Campaign Analytics**
+**AdCenter | Change History and Campaign Analytics**
 
 The Microsoft adCenter Change History Report project focused on improving transparency and accountability for search marketing (SEM) campaign changes by developing a detailed reporting interface. The Change History Report was designed to help Search Account Managers (SAMs) and adCenter Support Personnel (CSS) track user actions such as changes to accounts, campaigns, and ad groups. This reporting tool was crucial for resolving support issues, ensuring accurate campaign management, and identifying unauthorized changes.
 
