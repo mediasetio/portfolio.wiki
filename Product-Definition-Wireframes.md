@@ -2,7 +2,7 @@
 
 ## Google
 
-### AdWords Co-Marketing
+### Content Authoring | AdWords Co-Marketing
 
 In this project, we collaborated with Google's Co-Marketing team to address fraud prevention efforts tied to their AdWords voucher program. The attached wireframes illustrate a multi-step process designed to ensure that promotional codes were used only by legitimate users while providing a seamless user experience for eligible customers.
 
@@ -14,7 +14,7 @@ Each screen includes well-placed content explaining how the promo works, the val
 
 ## Uber
 
-### Driver App
+### Content Writing | Driver App
 
 In this project at Uber, we created a mobile digital W-9 experience to ensure driver-partners provided accurate and compliant tax information in line with IRS requirements. Since Uber operates as an earnings platform rather than an employer, drivers and couriers are independent contractors. As such, Uber does not deduct income taxes from earnings or issue paychecks, unlike traditional employment. Instead, Uber sends 1099 tax forms to both driver-partners and the IRS, summarizing their earnings.
 
@@ -29,7 +29,7 @@ The digital W-9 form, modeled after the official IRS W-9, captures essential tax
 
 ## YouTube
 
-### Creator Academy | Training Creators To Grow Their YouTube Channels
+### Content Creation | Creator Academy - Training Creators To Grow Their YouTube Channels
 
 YouTube lacked a unified training portal for content creators. While individual resources existed, they were scattered and did not offer an interactive learning experience. The YouTube Creator Academy was envisioned as a comprehensive learning hub, combining instructional videos, interactive lessons, and progress tracking to help creators build successful channels.
 
@@ -41,7 +41,7 @@ The Creator Academy became a go-to resource for YouTube creators, offering self-
 
 ## Genentech (Roche)
 
-### Optimizing MSL Resource Allocation with Genentech | Data Visualization
+### Data Visualization Content | Optimizing MSL Resource Allocation with Genentech
 
 Genentech needed a strategic solution to allocate its small team of Medical Science Liaisons (MSLs) effectively across states and focus areas related to specific treatments and molecules still in development. MSLs require a rare mix of medical expertise and field experience, making it crucial to focus their limited resources where they could make the most impact.
 
@@ -53,7 +53,7 @@ The dashboard became a critical tool for optimizing resource allocation. MSLs co
 
 ## Microsoft
 
-### AdCenter | Change History and Campaign Analytics
+### Content Development | AdCenter Change History and Campaign Analytics
 
 The Microsoft adCenter Change History Report project focused on improving transparency and accountability for search marketing (SEM) campaign changes by developing a detailed reporting interface. The Change History Report was designed to help Search Account Managers (SAMs) and adCenter Support Personnel (CSS) track user actions such as changes to accounts, campaigns, and ad groups. This reporting tool was crucial for resolving support issues, ensuring accurate campaign management, and identifying unauthorized changes.
 
@@ -65,7 +65,7 @@ The wireframes and early design drafts helped us shape the final content structu
 
 ## Propertyware
 
-### Account and Subscription Management
+### UX Content Creation | Account and Subscription Management
 
 The Propertyware project focused on Account and Service Preferences improving self-service capabilities for property management companies managing their subscription plans. The goal was to offer users full control over their subscription options—allowing them to adjust licenses, storage capacity, and add-on services such as Call Tracking and Pro Listings—all while providing clear pricing visibility.
 
@@ -75,7 +75,7 @@ Our role was to lead content development for every part of the interface, ensuri
 
 ## AT&T Wireless
 
-### Customer Care Content Development
+### Content Development | Customer Care
 
 The AT&T Unified Communications (UC) Product Overview Page project aimed to deliver a cohesive and intuitive content that offered customers clear and structured information about AT&T UC services. It provided an overview of features, system requirements, and service details for both mobile and desktop users.
 
