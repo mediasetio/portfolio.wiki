@@ -16,6 +16,14 @@ Each screen includes well-placed content explaining how the promo works, the val
 
 ### Driver App
 
+In this project at Uber, we created a mobile digital W-9 experience to ensure driver-partners provided accurate and compliant tax information in line with IRS requirements. Since Uber operates as an earnings platform rather than an employer, drivers and couriers are independent contractors. As such, Uber does not deduct income taxes from earnings or issue paychecks, unlike traditional employment. Instead, Uber sends 1099 tax forms to both driver-partners and the IRS, summarizing their earnings.
+
+Our role was focused on authoring all content for the digital W-9 mobile experience, covering everything from screen copy, navigation, button labels, help messages, tap states, and error handling, to explaining key tax concepts in a way that ensured clarity for driver-partners. This involved extensive collaboration with tax, legal, fraud, HR, and compliance teams to verify accuracy and align with regulatory requirements while keeping the language accessible and user-friendly.
+
+The digital W-9 form, modeled after the official IRS W-9, captures essential tax data such as name, address, federal tax classification (e.g., C-Corporation, Sole Proprietor), and taxpayer identification number (TIN), which can be a Social Security Number (SSN) or Employer Identification Number (EIN). The mobile interface also includes a certification step, where drivers confirm the accuracy of their tax information.
+
+Failure to submit valid tax information could result in backup tax withholding of 24% from driver earnings and expose drivers to potential penalties and interest on untaxed income. For Uber, submitting inaccurate 1099s could lead to significant IRS fines. By enforcing data validation and collecting digitally signed certifications, this solution reduced compliance risks while simplifying the process for driver-partners. The mobile experience also incorporated content guidance at each step, explaining terms like federal tax classification and certification in plain language, ensuring transparency and reducing errors - what is a TIN? What does certification mean? What happens if information is incorrect? The tap states and info icons we created allowed drivers to access help when they needed it, reducing confusion and support calls. 
+
 ![IRS 9W Tax Form and Mobile Wireframes Driver App FPO Mockups](https://github.com/mediasetio/portfolio/blob/main/images/IRS-W9-Tax-Form-and-Mobile-Wireframes-Uber-Driver-App.png)
 
 ## YouTube
