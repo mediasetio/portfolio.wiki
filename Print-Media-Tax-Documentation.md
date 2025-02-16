@@ -8,6 +8,8 @@ Our role involved leading content development for in-app notifications, form lab
 
 ![Uber Tax Summary Mockup FPO p1-2](https://github.com/mediasetio/portfolio/blob/main/images/uber-au-tax-summary-fpo-p1-2.png)
 
+Beyond improving partner confidence, these enhancements had a broader impact. In certain markets, these tax summaries were adopted as proof of income, helping partners qualify for consumer financing, credit cards, and loans. The documents became more than just tax records—they served as credible evidence of work history and continuous earnings on the platform, opening new financial opportunities for Uber partners worldwide.
+
 ![Uber Tax Summary Mockup FPO p3-4](https://github.com/mediasetio/portfolio/blob/main/images/uber-au-tax-summary-fpo-p3-4.png)
 
 ### U.S. 1099 Tax Forms for Filing Tax Returns, Driver Partners
