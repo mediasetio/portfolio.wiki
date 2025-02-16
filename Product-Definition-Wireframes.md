@@ -39,8 +39,15 @@ The Creator Academy became a go-to resource for YouTube creators, offering self-
 
 ![Wireframes YouTube Course Builder Creator Academy Grow Subscribers Courses](https://github.com/mediasetio/portfolio/blob/main/images/wireframes_course_builder_home_progress_screen_yt.png)
 
-### Genentech
+### Genentech (Roche)
 
+**Optimizing MSL Resource Allocation with Genentech**
+
+Genentech needed a strategic solution to allocate its small team of Medical Science Liaisons (MSLs) effectively across states and focus areas related to specific treatments and molecules still in development. MSLs require a rare mix of medical expertise and field experience, making it crucial to focus their limited resources where they could make the most impact.
+
+We developed content for a data-rich dashboard that provided MSLs with real-time insights on clinical trials, key opinion leader (KOL) sentiment, and field events. Our work included writing all messaging, labels, microcopy, and alerts, ensuring they adhered to Genentech’s brand style guide and compliance requirements. The goal was to make highly complex medical data digestible and actionable. We wrote content for modules like Sentiment Analysis, News Feed and Activity Tracking, helping MSLs prioritize outreach based on the latest data.
+
+The dashboard became a critical tool for optimizing resource allocation. MSLs could track clinical developments and KOL feedback more efficiently, allowing them to make data-driven decisions, ultimately improving Genentech’s medical education strategy.
 
 ![Wireframe Sentiment Analysis](https://github.com/mediasetio/portfolio/blob/main/images/wireframe_sentiment_analysis_dashboard.png)
 
