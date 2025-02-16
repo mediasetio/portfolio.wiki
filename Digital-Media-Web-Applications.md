@@ -32,9 +32,11 @@ Our role included content creation and messaging strategy for the portal’s use
 
 ## American Express 
 
-### Content Management | GCP Partner Portal
+### Content Management | AMEX GCP Partner Portal
 
-![Partner Portal Home Hero and Overview](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_home_hero.png)
+The American Express Partner Portal project was aimed at building a platform that streamlined partner engagement and referral management for AMEX Corporate Card representatives. Our role was instrumental in defining and executing the content strategy to ensure the portal met the needs of its diverse users—partners, sales representatives and internal AMEX teams.
+
+We focused on creating intuitive, user-centric content that guided partners through submitting referrals and tracking their statuses. We created all content, including labels, navigation items, calls to action and instructional text in line with AMEX’s brand and style guide. 
 
 ![Partner Portal Lead Submission and Referral Management](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_referral_management.png)
 
