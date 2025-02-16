@@ -72,9 +72,10 @@ The Propertyware project focused on Account and Service Preferences improving se
 Our role was to lead content development for every part of the interface, ensuring all elements were easy to understand, actionable, and aligned with the overall user experience. This included crafting microcopy for dropdowns, tooltips, and service descriptions while ensuring pricing and subscription details were communicated clearly and concisely. The messaging highlighted key contract terms, current features and the cost implications of each change, with content designed to help reduce friction in decision making.
 
 ![Wireframes Account Service SAAS](https://github.com/mediasetio/portfolio/blob/main/images/wireframe-account-services-saas.png)
-### AT&T Wireless
 
-![Bulk Data Addons Wireframe](https://github.com/mediasetio/portfolio/blob/main/images/Bulk_Data_Wires.png)
+## AT&T Wireless
+
+### Customer Care Content Development
 
 ![Wireframe Customer Care Portal Wireless Carrier](https://github.com/mediasetio/portfolio/blob/main/images/wireframe_wireless_carrier_business_care_portal.png)
 
