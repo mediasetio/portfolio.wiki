@@ -14,14 +14,14 @@
 ### [Narratives](Product-Definition-Narratives)
 ### [Templates](Product-Definition-Templates)
 
-# Quality Assurance
-### [UAT Documentation](Quality-Assurance-UAT-Documentation)
-
 # Product Documentation
 ### [Copy Decks](Product-Definition-Copy-Decks)
 ### [User Guides](Product-Documentation-User-Guides)
 ### [Case Studies](Product-Documentation-Case-Studies)
 ### [Release Notes](Product-Documentation-Release-Notes)
+
+# Quality Assurance
+### [UAT Documentation](Quality-Assurance-UAT-Documentation)
 
 # Websites
 ### [Consumer Websites](Websites-Consumer-Websites)
