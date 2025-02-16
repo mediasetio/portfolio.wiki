@@ -70,9 +70,12 @@ We played a key role in content strategy and messaging throughout the user inter
 
 ![Claims Data Entry Web Application](https://github.com/mediasetio/portfolio/blob/main/images/claim_entry_application_web_desktop.png)
 
-
 ## JCPenney
 
 ### Content Strategy | Loyalty Programs
+
+In the JC Penney loyalty program project, we focused on crafting content that clearly communicated the new perks and rewards to drive customer engagement and strengthen brand loyalty. The program offered a range of benefits, from exclusive birthday gifts and bonus coupons to points-based rewards and free shipping for cardholders. Our role was to simplify and showcase these features in a user-centric way, ensuring customers easily understood how to maximize their rewards.
+
+We developed a content strategy that highlighted the program's key benefits while maintaining a consistent tone and style. This included writing concise, actionable language for program descriptions, navigation labels, and promotional calls to action. The goal was to present complex reward structures in an intuitive format, encouraging users to participate actively. Additionally, we created personalized messaging for dashboards, helping users track points, view reward history, and stay updated on special offers—all aimed at enhancing the overall user experience and improving program retention.
 
 ![Ecommerce home hero image and loyalty card](https://github.com/mediasetio/portfolio/blob/main/images/jcp_points_my_rewards_web_desktop.png)
