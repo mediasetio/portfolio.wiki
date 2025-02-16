@@ -64,6 +64,10 @@ Our role was to create content strategy and user  messaging to inform restaurant
 
 ### Copywriting and Editing | HSI OWL | Medical Billing
 
+In the HSI Medical Billing application, our focus was on optimizing medical claim processing by aligning tasks with the appropriate level of expertise. The goal was to reduce costs of processing claims while maintaining high accuracy by delegating data intake tasks to entry-level associates and reserving more complex medical coding and QA work for certified professionals in medical billing.
+
+We played a key role in content strategy and messaging throughout the user interface. We authored content for navigation labels, dropdown menus, and instructional text to guide users through claim entry, document review, and coding processes. The interface was designed to ensure clarity at each step, helping data entry staff accurately capture patient and provider information from a variety of document types—faxed, emailed, or scanned medical records. For certified medical billing associates, the system provided advanced functionality for quality assurance and accurate medical coding, minimizing errors and improving claim submission rates. This clear division of tasks enabled a more streamlined workflow, improving both efficiency and overall operational costs.
+
 ![Claims Data Entry Web Application](https://github.com/mediasetio/portfolio/blob/main/images/claim_entry_application_web_desktop.png)
 
 
