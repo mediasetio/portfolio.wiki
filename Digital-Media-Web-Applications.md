@@ -2,9 +2,9 @@
 
 ### Content Development | Creator Academy 
 
-For the YouTube Creator Academy, our role centered around content strategy and messaging design to create an online learning experience for YouTube content creators. The goal was to help creators grow their channels by providing them with actionable lessons, branding strategies, and engagement techniques through structured video modules and interactive assessments.
+For the YouTube Creator Academy, our role centered around content strategy and messaging to create an online learning experience for YouTube content creators. The goal was to help creators grow their channels by providing them with actionable lessons, branding strategies and engagement techniques through structured video modules and interactive assessments.
 
-We developed a content strategy that focused on understanding the needs and personas of YouTube creators—from beginners learning the basics to experienced users aiming to expand their reach. I authored and refined all content for lesson modules, quizzes, step-by-step guides, topic mastery checklists and resource materials, ensuring that the messaging was concise and aligned with YouTube’s brand voice. 
+We developed a content strategy that focused on understanding the needs and personas of YouTube creators - from beginners learning the basics to experienced users aiming to expand their reach. We authored and refined the portal content related to structuring different lesson modules, quizzes, step-by-step guides, topic mastery checklists and resource materials, ensuring that the messaging was concise and aligned with YouTube’s brand voice. 
 
 ![YouTube Creator Academy Course Outline Web Application](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_course_outline_web_application.png)
 
