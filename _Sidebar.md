@@ -3,8 +3,8 @@
 ### [Web Applications](Digital-Media-Web-Applications)
 
 # Print Media
-### [Financial Documentation](Print-Media-Financial-Documentation)
 ### [Tax Documentation](Print-Media-Tax-Documentation)
+### [Financial Documentation](Print-Media-Financial-Documentation)
 
 # Product Definition
 ### [Wireframes](Product-Definition-Wireframes)
