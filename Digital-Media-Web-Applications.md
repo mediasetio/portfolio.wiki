@@ -38,8 +38,6 @@
 
 ### Content Writing and Editing | Restaurant Manager
 
-![Uber Eats Restaurant Manager Dashboard](https://github.com/mediasetio/portfolio/blob/main/images/uber_eats_restaurant_manager_left_nav_entry_point.png)
-
 ![Uber Eats Restaurant Manager Tax Documents Forms and Summaries](https://github.com/mediasetio/portfolio/blob/main/images/uber_eats_restaurant_manager_tax_documents.png)
 
 # Healthcare Systems Integrations
