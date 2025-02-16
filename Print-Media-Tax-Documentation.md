@@ -24,11 +24,14 @@ The result was a remarkable 80% reduction in tax related inquiries to support ce
 
 ![1099 Tax Forms In Uber Driver App Content Mockup](https://github.com/mediasetio/portfolio/blob/main/images/1099_tax_forms_in_driver_app_uber.png)
 
+## Uber
+
+### Content Development | Driver App
+
 For the Belgian market, we developed content and messaging for Uber’s Driver and Eats Apps to help partners understand their eligibility for Fiche 281.29 and Fiche 281.48 tax forms, issued under the local Sharing Economy regime. These forms are critical for partners to accurately declare their income to the Belgian Tax Administration and do it in a timely manner. 
 
 Our goal was to clearly explain the issuance process, timelines, and the criteria for receiving these tax forms, ensuring partners knew whether they qualified and when they could expect their forms. This effort reduced support inquiries by addressing a source of confusion — why a tax form might not be issued if a partner did not meet the income threshold. 
 
-### Belgium Tax Documents in Driver App, Rides, Driver Partners
 ![Belgium Tax Documents Driver App Content](https://github.com/mediasetio/portfolio/blob/main/images/be_tax_forms_fiche_driver_app_content.png)
 
 ### U.S. Income Thresholds in Driver App, Rides, Driver Partners
