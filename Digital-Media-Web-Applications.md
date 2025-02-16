@@ -1,6 +1,6 @@
 ## YouTube 
 
-### Content Development for YouTube Creator Academy | Google Course Builder
+### Content Development | Creator Academy 
 
 ![YouTube Creator Academy Course Builder Web Application](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_home_web_application.png)
 
@@ -8,19 +8,19 @@
 
 ## Google
 
-### UX Copywriting and Editing | Google SAMPI | Email Performance Analytics
+### UX Copywriting and Editing | SAMPI | Email Performance Analytics
 
 ![Email Campaign Performance Analytics Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi-email-performance_analytics_campaigns_web_application.png)
 
 ![Email Analytics Home Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi_email_performance_analytics_web_application_home.png)
 
-### Narrative Development | Google Trinity | Employee Engagement Programs
+### Narrative Development | Trinity | Employee Engagement Programs
 
 ![Employee Engagement Enterprise Application](https://github.com/mediasetio/portfolio/blob/main/images/trinity_internal_enterprise_web_application.png)
 
 ## American Express 
 
-### Content Management | AMEX Global Corporate Payments | Partner Referral Management
+### Content Management | AMEX GCP | Partner Referral Management
 
 ![Partner Portal Home Hero and Overview](https://github.com/mediasetio/portfolio/blob/main/images/partner_portal_home_hero.png)
 
