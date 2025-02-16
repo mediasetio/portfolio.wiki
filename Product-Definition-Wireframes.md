@@ -51,8 +51,6 @@ The dashboard became a critical tool for optimizing resource allocation. MSLs co
 
 ![Wireframe Sentiment Analysis](https://github.com/mediasetio/portfolio/blob/main/images/wireframe_sentiment_analysis_dashboard.png)
 
-![Wireframes Showcase Presentations](https://github.com/mediasetio/portfolio/blob/main/images/wireframes_presentations_showcase.png)
-
 ### Microsoft AdCenter
 
 ![AdCenter Wireframes Change History ](https://github.com/mediasetio/portfolio/blob/main/images/Wireframe_Change_History_Report_Wireframes_Mockup_FPO.png)
