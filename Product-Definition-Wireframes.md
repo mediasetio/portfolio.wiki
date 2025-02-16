@@ -2,7 +2,13 @@
 
 ## Google
 
-### AdWords Comarketing
+### AdWords Co-Marketing
+
+In this project, we collaborated with Google's Co-Marketing team to address fraud prevention efforts tied to their AdWords voucher program. The attached wireframes illustrate a multi-step process designed to ensure that promotional codes were used only by legitimate users while providing a seamless user experience for eligible customers.
+
+Our role involved creating clear, user-friendly microcopy and content to guide users through each step. The flow begins with a sign-up form where users input their email addresses, followed by a "Prove you’re not a robot" step requiring SMS verification to confirm user identity. Once verified, the user receives a confirmation email with their promo code and instructions on how to set up their AdWords account.
+
+Each screen includes well-placed content explaining how the promo works, the value of Google Ads, and tips for getting started. Additionally, FAQs and security messaging were embedded to clarify the verification process and address concerns about personal data use, further enhancing transparency and trust in the experience.
 
 ![Adwords Comarketing Mobile Wireframes](https://github.com/mediasetio/portfolio/blob/main/images/google_adwords_comarketing_wireframes.png)
 
