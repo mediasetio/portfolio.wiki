@@ -77,5 +77,9 @@ Our role was to lead content development for every part of the interface, ensuri
 
 ### Customer Care Content Development
 
+The AT&T Unified Communications (UC) Product Overview Page project aimed to deliver a cohesive and intuitive content that offered customers clear and structured information about AT&T UC services. It provided an overview of features, system requirements, and service details for both mobile and desktop users.
+
+Our role was focused on content development and messaging across the page, ensuring that each section was concise, informative, and easy to navigate. We developed content for expandable panels that allowed users to explore product details - e.g. UC Services for Mobile and PC Users, System and Device Operating Requirements - without overwhelming them with information all at once. This included writing microcopy for section headers, “Expand to learn more” calls to action and in-depth descriptions of product features and technical requirements.
+
 ![Wireframe Customer Care Portal Wireless Carrier](https://github.com/mediasetio/portfolio/blob/main/images/wireframe_wireless_carrier_business_care_portal.png)
 
