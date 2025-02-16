@@ -29,7 +29,13 @@ The digital W-9 form, modeled after the official IRS W-9, captures essential tax
 
 ## YouTube
 
-### Creator Academy
+### Creator Academy | Training Creators To Grow Their YouTube Channels
+
+YouTube lacked a unified training portal for content creators. While individual resources existed, they were scattered and did not offer an interactive learning experience. The YouTube Creator Academy was envisioned as a comprehensive learning hub, combining instructional videos, interactive lessons, and progress tracking to help creators build successful channels.
+
+We led the content development effort for the Creator Academy, collaborating with multiple stakeholders across YouTube to ensure the messaging and tone aligned with YouTube's brand and educational goals. Our role included drafting all user-facing content—screen text, navigation, tooltips, interactive messaging, and instructional copy—while shaping the wireframes and user flow to deliver an intuitive learning experience. We developed the structure and detailed microcopy to guide creators through each course, ensuring content clarity and engagement at every step.
+
+The Creator Academy became a go-to resource for YouTube creators, offering self-paced learning and structured courses. It enabled creators to gain insights into growing their channels and tracking progress while fostering engagement with YouTube’s educational tools. The pilot course registered thousands of active participants, ultimately improving creators' understanding of YouTube’s best practices and channel growth strategies.
 
 ![Wireframes YouTube Course Builder Creator Academy Grow Subscribers Courses](https://github.com/mediasetio/portfolio/blob/main/images/wireframes_course_builder_home_progress_screen_yt.png)
 
