@@ -38,7 +38,7 @@ Our goal was to clearly explain the issuance process, timelines, and the criteri
 
 ### Content Writing and UX Microcopy | Driver App
 
-For project we collaborated closely with Uber’s tax and legal teams to develop content that clarified income thresholds for 1099 tax forms while carefully navigating concerns around liability. Initially, there was significant resistance from stakeholders who worried that publishing any tax-related content might be misconstrued as tax advice, potentially exposing Uber to legal risks. However, after multiple rounds of discussion, UX insights and common sense prevailed. The content was written as factual guidance rather than advisory, striking a balance between partner education and tax compliance.
+For this project we collaborated closely with Uber’s tax and legal teams to develop content that clarified income thresholds for 1099 tax forms while carefully navigating concerns around liability. Initially, there was significant resistance from stakeholders who worried that publishing any tax-related content might be misconstrued as tax advice, potentially exposing Uber to legal risks. However, after multiple rounds of discussion, UX insights and common sense prevailed. The content was written as factual guidance rather than advisory, striking a balance between partner education and tax compliance.
 
 The result was a series of clear, actionable messages that helped partners understand when they would—or wouldn’t—receive a 1099 tax form based on their earnings and transactions. We provided state-specific details to cover different tax thresholds and requirements, offering transparency that greatly reduced confusion. 
 
