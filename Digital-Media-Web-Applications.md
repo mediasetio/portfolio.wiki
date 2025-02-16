@@ -2,8 +2,6 @@
 
 ### Content Development | Creator Academy 
 
-![YouTube Creator Academy Course Builder Web Application](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_home_web_application.png)
-
 ![YouTube Creator Academy Course Outline Web Application](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_course_outline_web_application.png)
 
 ## Google
