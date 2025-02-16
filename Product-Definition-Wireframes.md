@@ -40,9 +40,9 @@ The Creator Academy became a go-to resource for YouTube creators, offering self-
 ![Wireframes YouTube Course Builder Creator Academy Grow Subscribers Courses](https://github.com/mediasetio/portfolio/blob/main/images/wireframes_course_builder_home_progress_screen_yt.png)
 
 ### Genentech
-![Wireframe Sentiment Analysis](https://github.com/mediasetio/portfolio/blob/main/images/wireframe_sentiment_analysis_dashboard.png)
 
-![Wireframe Display Showcase](https://github.com/mediasetio/portfolio/blob/main/images/wireframe_display_showcase.png)
+
+![Wireframe Sentiment Analysis](https://github.com/mediasetio/portfolio/blob/main/images/wireframe_sentiment_analysis_dashboard.png)
 
 ![Wireframes Showcase Presentations](https://github.com/mediasetio/portfolio/blob/main/images/wireframes_presentations_showcase.png)
 
