@@ -2,6 +2,10 @@
 ## Tax Summaries
 ### Australia Tax Summaries
 
+Our work on Uber’s Tax Summary feature focused on crafting clear and actionable content to help driver and delivery partners access their tax-related documents with ease. Historically, partners struggled to locate and download critical tax forms like 1099s and annual summaries, resulting in increased support calls and decreased partner satisfaction. We took a content-first approach, shaping the messaging to guide users on how to access, understand, and share their earnings and tax summaries directly from the Driver App.
+
+Our role involved leading content development for in-app notifications, form labels, disclaimers, and contextual help messages, ensuring the tone remained factual yet approachable. We aligned the messaging with Uber’s brand voice and compliance requirements across multiple markets, including the U.S., Canada, and Australia. The result was a seamless, user-centric experience where partners could download and share their tax documents without additional steps or confusion, significantly reducing the need for customer support help.
+
 ![Uber Tax Summary Mockup FPO p1-2](https://github.com/mediasetio/portfolio/blob/main/images/uber-au-tax-summary-fpo-p1-2.png)
 
 ![Uber Tax Summary Mockup FPO p3-4](https://github.com/mediasetio/portfolio/blob/main/images/uber-au-tax-summary-fpo-p3-4.png)
