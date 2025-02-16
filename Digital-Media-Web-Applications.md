@@ -14,7 +14,7 @@
 
 ![Email Analytics Home Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi_email_performance_analytics_web_application_home.png)
 
-### Narrative Development | Trinity | Employee Engagement Programs
+### Narrative Development | Trinity
 
 ![Employee Engagement Enterprise Application](https://github.com/mediasetio/portfolio/blob/main/images/trinity_internal_enterprise_web_application.png)
 
