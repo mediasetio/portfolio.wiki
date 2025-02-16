@@ -8,11 +8,13 @@
 
 ## Google
 
-### Content Creation | Google SAMPI | Email Performance Analytics
+### UX Copywriting and Editing | Google SAMPI | Email Performance Analytics
 
 ![Email Campaign Performance Analytics Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi-email-performance_analytics_campaigns_web_application.png)
 
 ![Email Analytics Home Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi_email_performance_analytics_web_application_home.png)
+
+### Narrative Development | Google Trinity | Employee Engagement Programs
 
 ![Employee Engagement Enterprise Application](https://github.com/mediasetio/portfolio/blob/main/images/trinity_internal_enterprise_web_application.png)
 
