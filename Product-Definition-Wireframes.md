@@ -63,7 +63,13 @@ The wireframes and early design drafts helped us shape the final content structu
 
 ![AdCenter Wireframes Change History ](https://github.com/mediasetio/portfolio/blob/main/images/Wireframe_Change_History_Report_Wireframes_Mockup_FPO.png)
 
-### Propertyware
+## Propertyware
+
+### Account Management
+
+The Propertyware project focused on Account and Service Preferences improving self-service capabilities for property management companies managing their subscription plans. The goal was to offer users full control over their subscription options—allowing them to adjust licenses, storage capacity, and add-on services such as Call Tracking and Pro Listings—all while providing clear pricing visibility.
+
+Our role was to lead content development for every part of the interface, ensuring all elements were easy to understand, actionable, and aligned with the overall user experience. This included crafting microcopy for dropdowns, tooltips, and service descriptions while ensuring pricing and subscription details were communicated clearly and concisely. The messaging highlighted key contract terms, current features and the cost implications of each change, with content designed to help reduce friction in decision making.
 
 ![Wireframes Account Service SAAS](https://github.com/mediasetio/portfolio/blob/main/images/wireframe-account-services-saas.png)
 ### AT&T Wireless
