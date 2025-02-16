@@ -1,6 +1,6 @@
-# Uber Tax Documentation
-## Tax Summaries
-### Australia Tax Summaries
+## Uber
+
+### Content Strategy and UX Writing | Tax Summaries
 
 Our work on Uber’s Tax Summary feature focused on crafting clear and actionable content to help driver and delivery partners access their tax-related documents with ease. Historically, partners struggled to locate and download critical tax forms like 1099s and annual summaries, resulting in increased support calls and decreased partner satisfaction. We took a content-first approach, shaping the messaging to guide users on how to access, understand, and share their earnings and tax summaries directly from the Driver App.
 
