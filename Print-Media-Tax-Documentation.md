@@ -18,6 +18,10 @@ Beyond improving partner confidence, these enhancements had a broader impact. In
 
 ### Content Strategy and UX Writing | Driver App
 
+We crafted content and messaging for Uber’s Driver App to help partners easily determine if they were eligible to receive tax forms like 1099-K, 1099-MISC, or 1099-NEC and when these would be available. The messaging clarified the criteria for tax form issuance, explaining that partners whose earnings fell below the local state threshold would not receive a form. This simple information eliminated confusion and significantly reduced the need to call Customer Support.
+
+The result was a remarkable 80% reduction in tax related inquiries to support centers, driving substantial cost savings for the company. At the same time, it improved the partner experience and boosted customer satisfaction (CSAT). With clear, actionable language these screens provided partners with transparency and matter of fact explanations, enabling them to download their tax forms directly from the same app they use to drive. 
+
 ![1099 Tax Forms In Uber Driver App Content Mockup](https://github.com/mediasetio/portfolio/blob/main/images/1099_tax_forms_in_driver_app_uber.png)
 
 ### Belgium Tax Documents in Driver App, Rides, Driver Partners
