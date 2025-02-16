@@ -1,6 +1,6 @@
 ## YouTube 
 
-### Content Development | Creator Academy 
+### Content Development | YouTube Creator Academy 
 
 ![YouTube Creator Academy Course Builder Web Application](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_home_web_application.png)
 
@@ -8,7 +8,7 @@
 
 ## Google
 
-### UX Copywriting | SAMPI | Email Performance Analytics
+### UX Copywriting | Google Sampi
 
 ![Email Campaign Performance Analytics Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi-email-performance_analytics_campaigns_web_application.png)
 
