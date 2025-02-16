@@ -20,9 +20,9 @@ Micro-content was important to ensure customers could easily understand how to p
 
 ![Digital Rewards Mobile App](https://github.com/mediasetio/portfolio/blob/main/images/jcp_mobile_designs_content_digital_rewards.png)
 
-## Uber | Driver App
+## Uber
 
-### Microcopy and UX Content | Tax Forms and Delivery Method Preferences
+### Microcopy and UX Content | Driver App | Tax Forms and Delivery Method Preferences
 
 In this project for Uber, we extended the Driver app to provide driver partners with the option to request their 1099 tax form by mail. By default, all driver-partners who crossed the earnings threshold for their state would automatically receive their 1099 form online. However, if any users wanted to request a paper form sent via mail, they’d have that option within the app. Our role was to shape the navigation while crafting all microcopy and messaging to ensure clarity across different states and driver profiles.
 
