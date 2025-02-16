@@ -53,6 +53,14 @@ The dashboard became a critical tool for optimizing resource allocation. MSLs co
 
 ### Microsoft AdCenter
 
+**adCenter Change History | Campaign Analytics**
+
+The Microsoft adCenter Change History Report project focused on improving transparency and accountability for search marketing (SEM) campaign changes by developing a detailed reporting interface. The Change History Report was designed to help Search Account Managers (SAMs) and adCenter Support Personnel (CSS) track user actions such as changes to accounts, campaigns, and ad groups. This reporting tool was crucial for resolving support issues, ensuring accurate campaign management, and identifying unauthorized changes.
+
+Our role involved leading the content development, copywriting, and UX messaging for the Change History Report interface. We authored UI text, tooltips, form instructions, filter options, and report descriptions that guided users in generating reports and filtering results effectively. The content had to be clear, concise, and aligned with Microsoft’s style guidelines to ensure ease of use for adCenter users, while also being thorough enough to support both internal users and external advertisers in future phases.
+
+The wireframes and early design drafts helped us shape the final content structure for each section, focusing on user-friendly language for options such as date range selection, advanced settings filters (by account, campaign, and ad group), downloadable reports in .csv format with detailed change logs (who changed what, how it changed, old vs. new values). 
+
 ![AdCenter Wireframes Change History ](https://github.com/mediasetio/portfolio/blob/main/images/Wireframe_Change_History_Report_Wireframes_Mockup_FPO.png)
 
 ### Propertyware
