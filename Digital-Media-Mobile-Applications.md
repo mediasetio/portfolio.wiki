@@ -34,7 +34,7 @@ The flow begins in the Account section of the Driver app, where drivers can navi
 
 ## Uber
 
-### In App Content Writing | Mobile UX | W9 in Driver App
+### In App Content Writing and Mobile UX Writing | Driver App
 
 At Uber, we developed a digital version of the IRS Substitute W-9 form to address data quality issues resulting from collecting unvalidated tax info from driver partners. Previously, Uber collected Social Security Numbers (SSNs) and Employer Identification Numbers (EINs) without enforcing proper formatting checks, leading to incomplete or incorrect tax records. The new digital W-9 form was designed to enforce strict validation rules for input fields, ensuring the accuracy and integrity of tax data. 
 
@@ -44,7 +44,7 @@ We modeled the form closely after the official IRS W-9, guiding users through a 
 
 ## Uber
 
-### Messaging Content | Tap States
+### Messaging Content and Tap States | Driver App
 
 In this project at Uber, I focused on designing and authoring all tap state content within the digital W-9 tax form flow. These tap states were displayed when users tapped on "i" info icons or specific links — offering additional explanations, definitions and contextual guidance to help clarify key tax related concepts. The goal was to help users complete the process independently, minimizing confusion and reducing support requests to Uber’s customer service centers.
 
