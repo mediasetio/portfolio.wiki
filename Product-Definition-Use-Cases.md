@@ -6,10 +6,10 @@
 
 This use case describes the Residential Install (RI) Order Process at Frontier Communications. The process outlines the steps required to set up a new residential service for customers. It includes customer information entry, credit validation, service and equipment setup, and final provisioning steps to ensure smooth service activation.
 
-**Process Flow**
+**2. Process Flow**
 ![Residential Install Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/residential_install_process_flow.png)
 
-**2. Actors**
+**3. Actors**
 
 * Customer Service Representative (CSR) - Enters customer details, verifies information, and ensures the order is processed correctly.
 * Billing System - Validates billing information and processes necessary account setup.
@@ -17,19 +17,19 @@ This use case describes the Residential Install (RI) Order Process at Frontier C
 * Service & Equipment System - Configures service setup and equipment allocation.
 * Plant Provisioning Team - Reviews and provisions network infrastructure to support the new installation.
 
-**3. Pre-Conditions**
+**4. Pre-Conditions**
 
 * The customer has requested new residential service installation.
 * The customer provides physical address and billing details.
 * The necessary systems (billing, credit check, provisioning) are available and operational.
 
-**4. Post-Conditions**
+**5. Post-Conditions**
 
 * The new service is successfully installed and activated.
 * All customer details, billing information, and service configurations are recorded in the system.
 * The installation order is finalized and updated in the service order maintenance system.
 
-**5. Normal Flow: RI – Install Order Steps**
+**6. Normal Flow: RI – Install Order Steps**
 
 1. Enter "Quick View Screen" – The CSR begins the order process by accessing the system's quick view screen.
 1. Enter Physical Address – The customer's address is entered and verified.
@@ -49,7 +49,7 @@ This use case describes the Residential Install (RI) Order Process at Frontier C
 1. Review Recap Screen – A final review of the installation process is conducted.
 1. Type NS into Service Order Maintenance – The installation order is updated in the service order maintenance system.
 
-**6. Exception Scenarios**
+**7. Exception Scenarios**
 
 * Invalid Address – If the customer's address cannot be verified, the system prompts manual validation.
 * Failed Credit Check – If the customer does not meet credit requirements, alternative service options may be offered.
