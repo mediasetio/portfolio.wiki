@@ -195,4 +195,4 @@ Displays results from various requests onto the PeopleSoft CRM screen.
 1.1.6. Operation: ht.crm.EstablishCustomerRecord( )
 In this operation, PeopleSoft CRM Order Capture establishes a customer record based on the information provided.
 
-![Sequence Diagram Setup New Business or Government Account](https://github.com/mediasetio/portfolio/blob/main/images/ht_sequence_diagram_new_gov_accnt.png)
+![Sequence Diagram Setup New Government Account](https://github.com/mediasetio/portfolio/blob/main/images/ht_sequence_diagram_new_government_account.png)
