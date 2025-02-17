@@ -12,7 +12,6 @@
 ### [Copy Decks](Product-Definition-Copy-Decks)
 ### [Case Studies](Product-Documentation-Case-Studies)
 ### [User Guides](Product-Documentation-User-Guides)
-### [Release Notes](Product-Documentation-Release-Notes)
 
 # Quality Assurance
 ### [UAT Documentation](Quality-Assurance-UAT-Documentation)
