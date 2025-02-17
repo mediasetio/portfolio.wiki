@@ -10,23 +10,24 @@ This use case describes the installation of a new certificate chain on the Charg
 
 The CPMS is responsible for managing and controlling the charging stations and can now also help set them up for ISO15118 Plug and Charge. In this use case the CPMS sends a request to a charging station to install a new certificate chain, which is used for secure communication during Plug & Charge transactions. The charging station validates and installs the new certificate chain, then sends a confirmation back to the Central System (CPMS).
 
-Actors: 
+**Actors:**
+ 
 * Charge Point Management System (Central System)
 * Charging Station.
 
-Preconditions: 
+**Preconditions:**
 * The Charging Station is connected to the CPMS. The Central System has a new certificate chain to install on the Charging Station.
 
-Trigger: 
+**Trigger:**
 * The Central System decides to install a new certificate chain on the Charging Station.
 
-Main Flow (Happy Path):
+**Main Flow (Happy Path):**
 * CPMS sends an InstallCertificateChain.req PDU to the Charging Station with the new certificate chain.
 * Charging Station validates the received certificate chain.
 * If validation is successful, Charging Station installs the new certificate chain.
 * Charging Station sends an InstallCertificateChain.conf PDU to the Central System to confirm the successful installation of the new certificate chain.
 
-Postconditions: 
+**Postconditions:** 
 * The Charging Station has a new certificate chain installed. Implementation approach can vary based on  specific requirements of the charging station and the central system.
 
 ## AT&T Wireless
