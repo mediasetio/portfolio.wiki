@@ -12,6 +12,16 @@ Similarly the Filter Panel on the left enables users to refine performance data 
 
 ### HSI
 
+When automatic matching processes cannot confidently link a claim to a patient record, manual entity resolution is required. This process ensures claims are assigned to the correct patient by allowing users to compare multiple potential matches against key patient details.
+
+On the left panel, users can view the Patient Information associated with the claim, including the full name, date of birth, SSN, primary address, recent trips (medical visits), and claims held up due to unresolved entity issues. The right panel presents Possible Matches, displaying patients with similar identifying information. Each match includes the patient’s name, date of birth, SSN, primary address, recent trips for comparison, and, if available, policy and group numbers.
+
+To resolve a patient match, users begin by reviewing the Patient Information Panel and verifying the details from the claim, particularly the SSN, date of birth, and primary address, which serve as key identifiers. Next, they compare possible matches in the right panel. If an exact match is found, they can select “Select Patient” to link the claim to that record. If no single match stands out, clicking “More” on a potential match allows for a deeper review before making a selection.
+
+If no match is accurate, users can create a new record by selecting “Create New Patient Record” to establish a new entry for the claim. Otherwise, they finalize the selection by clicking “Link Patient and Save”, ensuring the claim is correctly associated. By following this structured approach, users can efficiently resolve entity mismatches, reducing errors in patient billing and minimizing claim processing delays.
+
+![Entity Resolution Patient Records](https://github.com/mediasetio/portfolio/blob/main/images/entity_resolution_user_guide.png)
+
 ![Claims Resolution Management Web Application](https://github.com/mediasetio/portfolio/blob/main/images/claim_resolution_patient_record_management_web_application.png)
 
 ![Claims Management Web Application](https://github.com/mediasetio/portfolio/blob/main/images/medical_claims_management_web_desktkop.png)
