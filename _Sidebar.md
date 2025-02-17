@@ -11,7 +11,6 @@
 ### [Process Flow Charts](Process-Modeling-Process-Flow-Charts)
 ### [Specifications](Specifications)
 ### [Use Cases](Product-Definition-Use-Cases)
-### [Narratives](Product-Definition-Narratives)
 ### [Templates](Product-Definition-Templates)
 
 # Product Documentation
