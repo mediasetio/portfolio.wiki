@@ -168,6 +168,8 @@ This use case describes the Residential Install (RI) Order Process at Frontier C
 * All customer details, billing information, and service configurations are recorded in the system.
 * The installation order is finalized and updated in the service order maintenance system.
 
+![Residential Install Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/residential_install_process_flow.png)
+
 **5. Normal Flow: RI – Install Order Steps**
 
 1. Enter "Quick View Screen" – The CSR begins the order process by accessing the system's quick view screen.
@@ -193,5 +195,3 @@ This use case describes the Residential Install (RI) Order Process at Frontier C
 * Invalid Address – If the customer's address cannot be verified, the system prompts manual validation.
 * Failed Credit Check – If the customer does not meet credit requirements, alternative service options may be offered.
 * Incomplete Provisioning – If plant provisioning is delayed, the installation order is flagged for follow-up.
-
-![Residential Install Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/residential_install_process_flow.png)
