@@ -2,10 +2,6 @@
 ### [Mobile Applications](Digital-Media-Mobile-Applications)
 ### [Web Applications](Digital-Media-Web-Applications)
 
-# Print Media
-### [Tax Documentation](Print-Media-Tax-Documentation)
-### [Financial Documentation](Print-Media-Financial-Documentation)
-
 # Product Definition
 ### [Wireframes](Product-Definition-Wireframes)
 ### [Process Flow Charts](Process-Modeling-Process-Flow-Charts)
@@ -21,6 +17,9 @@
 
 # Quality Assurance
 ### [UAT Documentation](Quality-Assurance-UAT-Documentation)
+
+# Print Media
+### [Tax Documentation](Print-Media-Tax-Documentation)
 
 # Websites
 ### [Consumer Websites](Websites-Consumer-Websites)
