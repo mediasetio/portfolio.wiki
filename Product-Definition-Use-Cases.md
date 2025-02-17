@@ -21,15 +21,13 @@ Trigger:
 * The Central System decides to install a new certificate chain on the Charging Station.
 
 Main Flow (Happy Path):
-1. CPMS sends an InstallCertificateChain.req PDU to the Charging Station with the new certificate chain.
-2. Charging Station validates the received certificate chain.
-3. If validation is successful, Charging Station installs the new certificate chain.
-4. Charging Station sends an InstallCertificateChain.conf PDU to the Central System to confirm the successful installation of the new certificate chain.
+* CPMS sends an InstallCertificateChain.req PDU to the Charging Station with the new certificate chain.
+* Charging Station validates the received certificate chain.
+* If validation is successful, Charging Station installs the new certificate chain.
+* Charging Station sends an InstallCertificateChain.conf PDU to the Central System to confirm the successful installation of the new certificate chain.
 
 Postconditions: 
 * The Charging Station has a new certificate chain installed. Implementation approach can vary based on  specific requirements of the charging station and the central system.
-
-![ev_charging_install_certificate_use_case_sequence_diagram](https://github.com/mediasetio/portfolio/blob/main/images/install_certificate_chain_use_case_sequence_diagram.png)
 
 ## AT&T Wireless
 
