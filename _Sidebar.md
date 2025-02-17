@@ -4,13 +4,13 @@
 
 # Product Definition
 ### [Wireframes](Product-Definition-Wireframes)
-### [Process Flow Charts](Process-Modeling-Process-Flow-Charts)
-### [Specifications](Specifications)
 ### [Use Cases](Product-Definition-Use-Cases)
+### [Specifications](Specifications)
+### [Process Flow Charts](Process-Modeling-Process-Flow-Charts)
 
 # Product Documentation
-### [Copy Decks](Product-Definition-Copy-Decks)
 ### [Case Studies](Product-Documentation-Case-Studies)
+### [Copy Decks](Product-Definition-Copy-Decks)
 ### [User Guides](Product-Documentation-User-Guides)
 
 # Quality Assurance
