@@ -174,7 +174,7 @@ Middleware application that facilitates information exchanges between PeopleSoft
 
 Application that captures information for the POTS order. It initiates calls to TIBCO Business Works to facilitate information exchanges with other applications required to complete the order.
 
-**Set-Up New Business/Govt Account – Sequence Diagram**
+**Sequence Operations**
 
 1.1.1. Operation: ht.crm.CaptureCustInfo( )
 The customer service rep captures the basic customer information required to create a new account.
