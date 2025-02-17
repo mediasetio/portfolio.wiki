@@ -38,7 +38,53 @@ The CPMS is responsible for managing and controlling the charging stations and c
 
 ## AT&T Wireless
 
-### Use Case | Business Process Overview
+### Use Case | Register CRU for POC
+
+**About this Use Case**
+This use case explains the different steps, which an existing Corporate Responsibility User (CRU) has to take in order to register a new 3G Microcell device in POC. CRU creates an account after verifying his ATT Wireless phone number (via SMS PIN from POC) and his email (via verification email from POC). CRU then registers the device by entering its serial number on the website. The main actors in this use case are CRU and POC. 
+
+**Use Case Summary**
+The purpose of this use case is to document the processes enabling Corporate Responsibility Users (CRU’s) to recover their login password for the Premier Online Care (POC) site.
+
+**Actors**
+POC Website 
+CRU
+
+**Triggers**
+CRU enters email and wireless number to retrieve his username by email.
+CRU accepts terms and conditions and clicks Continue to get a verification email from POC.
+CRU enters device number to register the 3G Microcell device.
+
+**Pre-Conditions**
+CRU has the 3G Microcell device
+CRU has access to the 3G Microcell Login website via the Internet
+
+**Post-Conditions**
+CRU has recovered created a 3G Microcell POC account
+CRU has registered the actual 3G Microcell device
+
+**Normal Flow: Self Registration of CRU for 3G Microcell Use Only**
+
+* CRU enters his wireless phone number in the ATT 3G Microcell Login Page in order to get a PIN POC system sends him a text messages (SMS) with the registration PIN
+* CRU enters the PIN
+* CRU fills out registration, login and postal info
+* CRU accepts terms and conditions
+* CRU views registration info confirmation page
+* POC system sends CRU a verification email to the email address provided in his registration info CRU verifies his email, by clicking on the Login button (or token link) in email
+* CRU logs into 3G Microcell site
+* CRU views Welcome screen
+* CRU starts 3G Microcell account setup
+* CRU views 3G Microcell registration page
+* CRU agrees to terms and conditions
+* CRU accepts license agreement
+* CRU registers 3G Microcell device
+* CRU enters primary user info
+* CRU creates approved user list
+* CRU reviews device set up info
+* CRU views device set up confirmation
+* CRU views set up and manage device landing page (if needed) CRU updates and saves device settings
+
+Business Process Flow Diagram
 
 ![Business Process Overview High Level Flow](https://github.com/mediasetio/portfolio/blob/main/images/Business_Process_Overview_Flow_Chart_Diagram.png)
 
