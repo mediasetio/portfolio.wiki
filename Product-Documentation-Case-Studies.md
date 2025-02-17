@@ -49,7 +49,9 @@ Beyond design and development, we created all relevant content and messaging for
 
 We developed all front-end code in HTML5, CSS3, JavaScript, and jQuery. We built the back-end functionality in Python on the Google App Engine and extended some of the Course Builder modules to meet client requirements and user needs.  
 
-We enabled the client to make content updates using the Course Builder Admin Interface, through which they also made announcements on course progress and scheduled Hangouts. We built a sandbox site for the client to test all functionality of the portal on YouTube and provide feedback. We deployed and maintained the online course for two weeks, after which we modified it and transitioned it into a self-paced mode when the course was completed.  
+We enabled the client to make content updates using the Course Builder Admin Interface, through which they also made announcements on course progress and scheduled Hangouts. We built a sandbox site for the client to test all functionality of the portal on YouTube and provide feedback. We deployed and maintained the online course for two weeks, after which we modified it and transitioned it into a self-paced mode when the course was completed.
+
+![YouTube Creator Academy Case Study](https://github.com/mediasetio/portfolio/blob/main/youtube-case-study-creator-academy.png)
 
 **The Result**
 
@@ -58,5 +60,3 @@ YouTube gained an online learning platform for delivering interactive training a
 The pilot two-week course, *Maximize Your Channel*, registered nearly 40,000 students with active YouTube channels, who learned from videos, training content, and other creators. YouTube creators interacted with each other via the Forum, Google Group, and Google Hangout while the course was live, sharing knowledge and experience.  
 
 When the course was completed, YouTube visitors continued to benefit from the training videos and learning materials and tested their knowledge with the online assessments. The structured content, instructional messaging, and user-friendly design helped creators navigate the platform efficiently, making it easier to engage with YouTube’s learning resources and apply best practices to grow their channels.
-
-![YouTube Creator Academy Case Study](https://github.com/mediasetio/portfolio/blob/main/youtube-case-study-creator-academy.png)
