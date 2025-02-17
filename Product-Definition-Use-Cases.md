@@ -14,6 +14,9 @@ This use case describes the Residential Install (RI) Order Process at Frontier C
 * Service & Equipment System - Configures service setup and equipment allocation.
 * Plant Provisioning Team - Reviews and provisions network infrastructure to support the new installation.
 
+**Process Flow**
+![Residential Install Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/residential_install_process_flow.png)
+
 **3. Pre-Conditions**
 
 * The customer has requested new residential service installation.
@@ -25,8 +28,6 @@ This use case describes the Residential Install (RI) Order Process at Frontier C
 * The new service is successfully installed and activated.
 * All customer details, billing information, and service configurations are recorded in the system.
 * The installation order is finalized and updated in the service order maintenance system.
-
-![Residential Install Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/residential_install_process_flow.png)
 
 **5. Normal Flow: RI – Install Order Steps**
 
