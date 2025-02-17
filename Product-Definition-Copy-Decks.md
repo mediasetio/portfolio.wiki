@@ -1,6 +1,6 @@
 ## American Express
 
-### Content Development | PAYEVE
+### Content Strategy and Copywriting | PAYEVE
 
 **CMS Copy Deck Excerpts**
 
@@ -14,7 +14,7 @@ Our role extended beyond technical implementation to shaping the content strateg
 
 ## Google
 
-### Content Development | AdWords Co-Marketing and Partner Messaging
+### Content Production | AdWords Co-Marketing and Partner Messaging
 
 We led content development and partner messaging for Google's Co-Marketing program, which helped small businesses access Google Ads through strategic partnerships with companies like GoDaddy and Netfirms. Our role focused on crafting clear, action-driven messaging that guided users through the process of redeeming promotional ad credits and launching their first campaigns.
 
