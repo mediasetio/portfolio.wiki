@@ -96,15 +96,43 @@ CRU has registered the actual 3G Microcell device
 
 ## Hawaiian Telecom
 
-### Use Case | Validate Existing Customer
+### Use Case | Set Up New Business/ Government Account
 
-![Use Case Validate Existing Customer](https://github.com/mediasetio/portfolio/blob/main/images/ht_use_case_validate_existing_customer.png)
+**Use Case Description**
 
-![Sequence Diagram Setup New Government Account Telecom](https://github.com/mediasetio/portfolio/blob/main/images/Sequence_diagram_setup_new_government_acct.png)
+This use case reflects the activities undertaken to establish a business or government customer. Included in this use case is the capture and validation of all service locations for the customer.
 
-![Activity Diagram Telecom](https://github.com/mediasetio/portfolio/blob/main/images/activity_diagram_setup_new_govt_account.png)
+**1.2 Actors**
 
-![Use Case Description](https://github.com/mediasetio/portfolio/blob/main/images/use-case-description-new-business.png)
+Order Entry Clerk
+The customer service representative who works with the customer to identify their needs and capture the order.
+Actor Name: TIBCO Bus Works
 
-![Operations Step by Step](https://github.com/mediasetio/portfolio/blob/main/images/operations_setup_new_govt_account.png)
+TIBCO Bus Works
+Middleware application that facilitates information exchanges between PeopleSoft CRM, AAIS-NB, and Indus.
 
+PeopleSoft CRM
+Application that captures information for the POTS order. It initiates calls to TIBCO Business Works to facilitate information exchanges with other applications required to complete the order.
+
+**Set-Up New Business/Govt Account – Sequence Diagram**
+
+1.1.1. Operation: ht.crm.CaptureCustInfo( )
+The customer service rep captures the basic customer information required to create a new account.
+
+1.1.2. Operation: ht.crm.CaptureSvcLoc( )
+Customer Service Rep captures the location/address for the service.
+
+1.1.3. Operation: ht.bw.AddressValidationRequest( )
+Requests a validation of the service location address given by the customer.
+
+1.1.4. Operation: ht.bw.AddressValidationReply( )
+Reflects the response from AAIS-NB back to TIBCO BusinessWorks for an address validation request.
+The response is passed to PeopleSoft CRM.
+
+1.1.5. Operation: ht.crm.DisplayResults( )
+Displays results from various requests onto the PeopleSoft CRM screen.
+
+1.1.6. Operation: ht.crm.EstablishCustomerRecord( )
+In this operation, PeopleSoft CRM Order Capture establishes a customer record based on the information provided.
+
+![Sequence Diagram Setup New Business or Government Account](https://github.com/mediasetio/portfolio/blob/main/images/ht_sequence_diagram_new_gov_accnt.png)
