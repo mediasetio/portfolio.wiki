@@ -1,6 +1,6 @@
 ## Microsoft AdCenter 
 
-### Specification Writing | AdCenter 
+### Specification Writing | AdCenter | Change History (Excerpt)
 
 **1. SUMMARY AND PURPOSE**
 
@@ -83,4 +83,132 @@ Ideal solution: Allow SAMs to navigate different accounts, campaigns, and ad gro
 Biggest pain point: Having to call support to access change history.
 Ideal solution: Direct self-service access to Change History Reports to avoid unnecessary delays.
 
+===========================================================================================
+
+### Specification Writing | AdCenter | Campaign Analytics (Excerpt)
+
+**1. SUMMARY AND PURPOSE**
+
+This document describes the Conversion Tracking and Campaign Analytics settings and UI, required from Microsoft AdCenter to meet the demands of online advertisers and the Microsoft - Yahoo Definitive Agreement from February 19th, 2010. The purpose of this specification is to provide a high-level overview of the conversion tracking and campaign analytics components, settings, and workflow.
+
+**2. HOW IT WORKS**
+
+An advertiser decides to start monitoring the conversion rates of their advertising campaigns and accesses their AdCenter account to define the necessary settings through one of the multiple entry points in the AdCenter UI.
+
+When the advertiser starts defining those settings, they will first see a Welcome Screen with three options:
+
+* Conversion Only Analytics
+* Campaign Analytics
+* No Thanks
+* Conversion Only Analytics Workflow
+
+If the advertiser chooses Conversion Only Analytics, they will specify:
+
+A goal
+* The security level of the web page (http:// or https://)
+* Revenue and costs
+* A tracking code to copy and paste into the page they want to track
+* The final step will take the user to a dashboard table containing fields of all the settings they just defined.
+
+Campaign Analytics Workflow
+If the advertiser chooses Campaign Analytics, they will go through a similar workflow but with one extra step – Stages.
+The workflow will be:
+Goal Name → Page Security Level → Stages → Revenue → Costs → Tracking Code Snippets → Dashboard Table
+
+**3. BACKGROUND**
+Online advertisers need to understand which keywords, ad groups, and campaigns perform well and which ones need optimization.
+
+They gain this knowledge through conversion tracking data, measuring the effectiveness of their ad campaigns, primarily in terms of Return on Investment (ROI) – profit per dollar spent on advertising.
+
+Additionally, AdCenter must be able to:
+
+Show which pages in the conversion process are most commonly abandoned by visitors.
+Provide design improvement insights to advertisers and website owners.
+For more background and research information, refer to the References section of the Appendix, which includes:
+
+Detailed Analytics Scenarios
+Links to the Campaign Analytics and Reports Specification
+Analytics and Conversion Tracking MRD
+
+**4. CONTEXT**
+Conversion Only
+For AdCenter to provide this level of conversion tracking data, advertisers must be able to define their tracking settings.
+
+These conversion tracking settings will be gathered in a Conversion Only workflow, which will include:
+
+* Goal Name
+* Security Level
+* Revenue and Costs
+* Tracking Code to tag the confirmation page (e.g., a "Thank You" page after a purchase transaction).
+* Campaign Analytics
+
+The Campaign Analytics workflow will collect the same settings as Conversion Only, but will also capture advertiser-defined Stages in the conversion process.
+
+Stages
+Stages are specific pages in the advertiser’s website that are part of the conversion process.
+Advertisers must be able to name these Stages with custom labels.
+
+Purpose of Monitoring Stages
+* Site design and optimization: Helps advertisers improve the pages where visitors spend the most time or exit frequently.
+* Financial results improvement: Helps advertisers enhance conversion rates by identifying potential drop-off points.
+
+If advertisers want to improve not only their financial results but also the design of their website, they must be able to track:
+
+* Which pages visitors interact with the most
+* Which pages are frequently exited
+
+Such insights help advertisers determine whether a redesign is needed to:
+
+* Enhance user experience
+* Reduce abandoned purchase paths
+* Improve financial performance
+
+**5. TERMINOLOGY**
+
+Goals
+A Goal is a confirmation page displayed after a visitor completes a conversion action, such as:
+
+* Purchase
+* Download
+* Registration
+* Quote request
+* Contact form submission
+* Newsletter signup
+
+Example
+If a website’s goal is to sell pink umbrellas, and a visitor buys one, they will see a "Thank You For Your Purchase" page after their payment is processed.
+
+Common Goal Names
+* Purchase
+* Buy
+* Download
+* Signup
+* Register
+* Contact
+
+Goal names reflect the specific business objective that advertisers want their visitors to achieve.
+
+Stages
+Stages represent the different steps of the purchase path a user follows before completing a conversion action.
+
+Example - E-commerce Website Stages
+* Landing Page
+* Product Page
+* Shopping Cart
+* Checkout Page
+* Purpose of Stages
+
+Advertisers must be able to define and name different Stages to track the conversion process effectively.
+Analytics data from AdCenter will show:
+* Where visitors drop off the most
+* Which pages visitors enter or exit the website from
+
+Such insights help advertisers determine whether they need a website redesign to:
+
+* Optimize user experience
+* Minimize abandoned purchase paths
+* Increase conversions and revenue
+* Difference Between Goals and Stages
+* Goals = Final confirmation page shown after a successful conversion (e.g., purchase completion).
+* Stages = Intermediate pages users go through before reaching the final goal.
 ===========================================================================================
