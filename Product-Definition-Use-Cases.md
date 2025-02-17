@@ -102,16 +102,19 @@ CRU has registered the actual 3G Microcell device
 
 This use case reflects the activities undertaken to establish a business or government customer. Included in this use case is the capture and validation of all service locations for the customer.
 
-**1.2 Actors**
+**Actors**
 
-Order Entry Clerk
+**Order Entry Clerk**
+
 The customer service representative who works with the customer to identify their needs and capture the order.
 Actor Name: TIBCO Bus Works
 
-TIBCO Bus Works
+**TIBCO Bus Works**
+
 Middleware application that facilitates information exchanges between PeopleSoft CRM, AAIS-NB, and Indus.
 
-PeopleSoft CRM
+**PeopleSoft CRM**
+
 Application that captures information for the POTS order. It initiates calls to TIBCO Business Works to facilitate information exchanges with other applications required to complete the order.
 
 **Set-Up New Business/Govt Account – Sequence Diagram**
