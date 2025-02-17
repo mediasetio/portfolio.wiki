@@ -1,6 +1,6 @@
 ## EV Charging Platform
 
-### Use Case Writing | Install New Certificate Chain
+### Use Case | Install New Certificate Chain
 
 **Description:**
 
