@@ -3,6 +3,7 @@
 ### Content Development and UX Writing | Email Campaign Performance Analytics
 
 **Background**
+
 Google asked for an online portal to track and evaluate the performance of its email marketing campaigns.
 
 **The Challenge**
@@ -24,14 +25,36 @@ One of the main benefits of Sampi was the increased usability, which enabled use
 
 The product had built-in features, such as color coding of performance metrics, based on specific predefined thresholds, which talked directly to first time users without even waiting for them to ask any questions. For example - any deployments that had over 0.5% unsubscribe rate would be colored in red and those with 4% click rate would be in green. Thresholds were editable, so users could tell a story by quickly highlighting patterns in their campaigns for the entire quarter or year, and then share that particular view by sending a link to another Googler (a-la Google Docs).
 
-![Google Email Analytics Case Study](https://github.com/mediasetio/portfolio/blob/main/images/google_email_performance_analytics_case_study.png)
-
-![Email Analytics Home Web Application](https://github.com/mediasetio/portfolio/blob/main/images/sampi_email_performance_analytics_web_application_home.png)
-
 ## YouTube
 
-### Training Creators to Grow Subscriber Base
+### YouTube Creator Academy - Case Study  
 
-![YouTube Creator Academy Case Study Excerpt](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_case_study.png)
+**Background**
 
-![YouTube Creator Academy Course Builder Web Application](https://github.com/mediasetio/portfolio/blob/main/images/youtube_creator_academy_home_web_application.png)
+YouTube requested an online training portal to provide video lessons and assessments for its content partners.  
+
+**The Challenge**
+
+YouTube had various offline learning materials on how to use its different learning assets but lacked an online training portal with instructional videos and knowledge-testing tools.  
+
+Google had an open-source education platform, Course Builder, which did not fit all requirements for delivering YouTube-related training.  
+
+We were tasked with designing and building the front-end interface of the online training portal while extending Course Builder’s modules to meet functional requirements. YouTube One Channel had already launched and needed to be evangelized among its users and channel owners. YouTube Creator Academy had to be developed on an accelerated schedule to serve as both a training and marketing vehicle for One Channel.  
+
+**The Solution**
+
+We interviewed various stakeholders at YouTube to understand their business goals and requirements for building an online training portal for content creators. We then designed the user experience, wireframes, information architecture, and high-fidelity designs to shape the front-end interface of the YouTube Creator Academy.  
+
+Beyond design and development, we created all relevant content and messaging for the platform outside of the video lessons produced by YouTube. This included instructional copy, UI labels, course descriptions, navigation elements, assessment content, and call-to-action messaging, ensuring clarity, accessibility, and engagement for creators at different experience levels.  
+
+We developed all front-end code in HTML5, CSS3, JavaScript, and jQuery. We built the back-end functionality in Python on the Google App Engine and extended some of the Course Builder modules to meet client requirements and user needs.  
+
+We enabled the client to make content updates using the Course Builder Admin Interface, through which they also made announcements on course progress and scheduled Hangouts. We built a sandbox site for the client to test all functionality of the portal on YouTube and provide feedback. We deployed and maintained the online course for two weeks, after which we modified it and transitioned it into a self-paced mode when the course was completed.  
+
+**The Result**
+
+YouTube gained an online learning platform for delivering interactive training and instructional videos for its content partners and creators.  
+
+The pilot two-week course, *Maximize Your Channel*, registered nearly 40,000 students with active YouTube channels, who learned from videos, training content, and other creators. YouTube creators interacted with each other via the Forum, Google Group, and Google Hangout while the course was live, sharing knowledge and experience.  
+
+When the course was completed, YouTube visitors continued to benefit from the training videos and learning materials and tested their knowledge with the online assessments. The structured content, instructional messaging, and user-friendly design helped creators navigate the platform efficiently, making it easier to engage with YouTube’s learning resources and apply best practices to grow their channels.
