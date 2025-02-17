@@ -2,7 +2,7 @@
 
 ### Content Development | AMEX PAYEVE
 
-**CMS Copy Deck Excerpt**
+**CMS Copy Deck Excerpts**
 
 We partnered with American Express to develop the Payve website, a digital central payments solution designed to help businesses optimize their capital management. This project involved not only the design and development of the site but also the creation of a content management system (CMS) that enabled seamless content updates. Our focus was on crafting clear, value-driven messaging that conveyed Payve’s benefits—enhancing cash flow visibility, automating payments, streamlining supplier onboarding, and leveraging spend analytics for smarter financial decision-making.
 
