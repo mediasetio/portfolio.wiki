@@ -58,3 +58,5 @@ YouTube gained an online learning platform for delivering interactive training a
 The pilot two-week course, *Maximize Your Channel*, registered nearly 40,000 students with active YouTube channels, who learned from videos, training content, and other creators. YouTube creators interacted with each other via the Forum, Google Group, and Google Hangout while the course was live, sharing knowledge and experience.  
 
 When the course was completed, YouTube visitors continued to benefit from the training videos and learning materials and tested their knowledge with the online assessments. The structured content, instructional messaging, and user-friendly design helped creators navigate the platform efficiently, making it easier to engage with YouTube’s learning resources and apply best practices to grow their channels.
+
+![YouTube Case Study Creator Academy](https://github.com/mediasetio/portfolio/blob/main/images/youtube-creator-academy-case-study.png)
