@@ -1,6 +1,6 @@
 ## Frontier Communications
 
-### Use Case | Install Order Process
+### Use Case | Residential Install Order
 
 **1. Use Case Description**
 
