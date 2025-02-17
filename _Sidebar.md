@@ -9,7 +9,7 @@
 # Product Definition
 ### [Wireframes](Product-Definition-Wireframes)
 ### [Process Flow Charts](Process-Modeling-Process-Flow-Charts)
-### [PRDs and Specifications](Product-Definition-PRDs-and-Specifications)
+### [Specifications](Specifications)
 ### [Use Cases](Product-Definition-Use-Cases)
 ### [Narratives](Product-Definition-Narratives)
 ### [Templates](Product-Definition-Templates)
