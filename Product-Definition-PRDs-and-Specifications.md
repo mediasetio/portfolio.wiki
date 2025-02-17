@@ -83,4 +83,4 @@ Ideal solution: Allow SAMs to navigate different accounts, campaigns, and ad gro
 Biggest pain point: Having to call support to access change history.
 Ideal solution: Direct self-service access to Change History Reports to avoid unnecessary delays.
 
-### Change History ![Change History Summary and Purpose](https://github.com/mediasetio/portfolio/blob/main/images/change_history_summary_and_purpose.png)
+==============================================================================================================================
