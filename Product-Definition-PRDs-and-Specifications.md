@@ -83,7 +83,8 @@ Ideal solution: Allow SAMs to navigate different accounts, campaigns, and ad gro
 Biggest pain point: Having to call support to access change history.
 Ideal solution: Direct self-service access to Change History Reports to avoid unnecessary delays.
 
-===========================================================================================
+======================================================================================
+
 ## Microsoft
 
 ### Specification Writing | AdCenter | Campaign Analytics (Excerpt)
@@ -212,4 +213,4 @@ Such insights help advertisers determine whether they need a website redesign to
 * Difference Between Goals and Stages
 * Goals = Final confirmation page shown after a successful conversion (e.g., purchase completion).
 * Stages = Intermediate pages users go through before reaching the final goal.
-===========================================================================================
+======================================================================================
