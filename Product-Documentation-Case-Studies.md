@@ -45,9 +45,7 @@ We were tasked with designing and building the front-end interface of the online
 
 We interviewed various stakeholders at YouTube to understand their business goals and requirements for building an online training portal for content creators. We then designed the user experience, wireframes, information architecture, and high-fidelity designs to shape the front-end interface of the YouTube Creator Academy.  
 
-Beyond design and development, we created all relevant content and messaging for the platform outside of the video lessons produced by YouTube. This included instructional copy, UI labels, course descriptions, navigation elements, assessment content, and call-to-action messaging, ensuring clarity, accessibility, and engagement for creators at different experience levels.  
-
-We developed all front-end code in HTML5, CSS3, JavaScript, and jQuery. We built the back-end functionality in Python on the Google App Engine and extended some of the Course Builder modules to meet client requirements and user needs.  
+Beyond design and development, we created all relevant content and messaging for the platform outside of the video lessons produced by YouTube. This included instructional copy, UI labels, course descriptions, navigation elements, assessment content, and call-to-action messaging, ensuring clarity, accessibility, and engagement for creators at different experience levels.  We developed all front-end code in HTML5, CSS3, JavaScript, and jQuery. We built the back-end functionality in Python on the Google App Engine and extended some of the Course Builder modules to fit our purpose.
 
 We enabled the client to make content updates using the Course Builder Admin Interface, through which they also made announcements on course progress and scheduled Hangouts. We built a sandbox site for the client to test all functionality of the portal on YouTube and provide feedback. We deployed and maintained the online course for two weeks, after which we modified it and transitioned it into a self-paced mode when the course was completed.
 
