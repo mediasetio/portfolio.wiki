@@ -16,8 +16,8 @@
 
 # Product Documentation
 ### [Copy Decks](Product-Definition-Copy-Decks)
-### [User Guides](Product-Documentation-User-Guides)
 ### [Case Studies](Product-Documentation-Case-Studies)
+### [User Guides](Product-Documentation-User-Guides)
 ### [Release Notes](Product-Documentation-Release-Notes)
 
 # Quality Assurance
