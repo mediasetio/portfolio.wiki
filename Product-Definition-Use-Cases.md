@@ -1,3 +1,59 @@
+## Frontier Communications
+
+### Use Case | Install Order Process
+
+**1. Use Case Description**
+
+This use case describes the Residential Install (RI) Order Process at Frontier Communications. The process outlines the steps required to set up a new residential service for customers. It includes customer information entry, credit validation, service and equipment setup, and final provisioning steps to ensure smooth service activation.
+
+**2. Actors**
+
+* Customer Service Representative (CSR) - Enters customer details, verifies information, and ensures the order is processed correctly.
+* Billing System - Validates billing information and processes necessary account setup.
+* Credit Check System - Runs a credit check to assess eligibility for service activation.
+* Service & Equipment System - Configures service setup and equipment allocation.
+* Plant Provisioning Team - Reviews and provisions network infrastructure to support the new installation.
+
+**3. Pre-Conditions**
+
+* The customer has requested new residential service installation.
+* The customer provides physical address and billing details.
+* The necessary systems (billing, credit check, provisioning) are available and operational.
+
+**4. Post-Conditions**
+
+* The new service is successfully installed and activated.
+* All customer details, billing information, and service configurations are recorded in the system.
+* The installation order is finalized and updated in the service order maintenance system.
+
+![Residential Install Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/residential_install_process_flow.png)
+
+**5. Normal Flow: RI – Install Order Steps**
+
+1. Enter "Quick View Screen" – The CSR begins the order process by accessing the system's quick view screen.
+1. Enter Physical Address – The customer's address is entered and verified.
+1. Check Credit History – A preliminary credit history check is performed.
+1. Run Credit Check – The system processes a full credit check to assess service eligibility.
+1. Enter Billing Information – The CSR enters the customer's billing details.
+1. Complete Directory – The customer's directory information is set up.
+1. Complete Calling Card – Calling card setup is completed if applicable.
+1. Complete Equal Access – The equal access service configuration is confirmed.
+1. Complete Service & Equipment – The service plan and necessary equipment are assigned.
+1. Complete Promotion – Any applicable promotions or discounts are applied to the order.
+1. Complete ISP Screen – The CSR ensures that the customer's ISP service preferences are recorded.
+1. Complete Plant Provisioning – The network provisioning team ensures infrastructure readiness.
+1. Review Work Record – A review of the work record ensures all steps are accurately logged.
+1. Complete Plant Remarks – Additional remarks related to provisioning and service setup are documented.
+1. Complete Memo Screen – Internal memos related to the installation are recorded.
+1. Review Recap Screen – A final review of the installation process is conducted.
+1. Type NS into Service Order Maintenance – The installation order is updated in the service order maintenance system.
+
+**6. Exception Scenarios**
+
+* Invalid Address – If the customer's address cannot be verified, the system prompts manual validation.
+* Failed Credit Check – If the customer does not meet credit requirements, alternative service options may be offered.
+* Incomplete Provisioning – If plant provisioning is delayed, the installation order is flagged for follow-up.
+
 ## EV Charging Platform
 
 ### Use Case | Install New Certificate Chain
@@ -139,59 +195,3 @@ Displays results from various requests onto the PeopleSoft CRM screen.
 In this operation, PeopleSoft CRM Order Capture establishes a customer record based on the information provided.
 
 ![Sequence Diagram Setup New Business or Government Account](https://github.com/mediasetio/portfolio/blob/main/images/ht_sequence_diagram_new_gov_accnt.png)
-
-## Frontier Communications
-
-### Use Case | Install Order Process
-
-**1. Use Case Description**
-
-This use case describes the Residential Install (RI) Order Process at Frontier Communications. The process outlines the steps required to set up a new residential service for customers. It includes customer information entry, credit validation, service and equipment setup, and final provisioning steps to ensure smooth service activation.
-
-**2. Actors**
-
-* Customer Service Representative (CSR) - Enters customer details, verifies information, and ensures the order is processed correctly.
-* Billing System - Validates billing information and processes necessary account setup.
-* Credit Check System - Runs a credit check to assess eligibility for service activation.
-* Service & Equipment System - Configures service setup and equipment allocation.
-* Plant Provisioning Team - Reviews and provisions network infrastructure to support the new installation.
-
-**3. Pre-Conditions**
-
-* The customer has requested new residential service installation.
-* The customer provides physical address and billing details.
-* The necessary systems (billing, credit check, provisioning) are available and operational.
-
-**4. Post-Conditions**
-
-* The new service is successfully installed and activated.
-* All customer details, billing information, and service configurations are recorded in the system.
-* The installation order is finalized and updated in the service order maintenance system.
-
-![Residential Install Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/residential_install_process_flow.png)
-
-**5. Normal Flow: RI – Install Order Steps**
-
-1. Enter "Quick View Screen" – The CSR begins the order process by accessing the system's quick view screen.
-1. Enter Physical Address – The customer's address is entered and verified.
-1. Check Credit History – A preliminary credit history check is performed.
-1. Run Credit Check – The system processes a full credit check to assess service eligibility.
-1. Enter Billing Information – The CSR enters the customer's billing details.
-1. Complete Directory – The customer's directory information is set up.
-1. Complete Calling Card – Calling card setup is completed if applicable.
-1. Complete Equal Access – The equal access service configuration is confirmed.
-1. Complete Service & Equipment – The service plan and necessary equipment are assigned.
-1. Complete Promotion – Any applicable promotions or discounts are applied to the order.
-1. Complete ISP Screen – The CSR ensures that the customer's ISP service preferences are recorded.
-1. Complete Plant Provisioning – The network provisioning team ensures infrastructure readiness.
-1. Review Work Record – A review of the work record ensures all steps are accurately logged.
-1. Complete Plant Remarks – Additional remarks related to provisioning and service setup are documented.
-1. Complete Memo Screen – Internal memos related to the installation are recorded.
-1. Review Recap Screen – A final review of the installation process is conducted.
-1. Type NS into Service Order Maintenance – The installation order is updated in the service order maintenance system.
-
-**6. Exception Scenarios**
-
-* Invalid Address – If the customer's address cannot be verified, the system prompts manual validation.
-* Failed Credit Check – If the customer does not meet credit requirements, alternative service options may be offered.
-* Incomplete Provisioning – If plant provisioning is delayed, the installation order is flagged for follow-up.
