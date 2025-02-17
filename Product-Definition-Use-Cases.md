@@ -6,6 +6,9 @@
 
 This use case describes the Residential Install (RI) Order Process at Frontier Communications. The process outlines the steps required to set up a new residential service for customers. It includes customer information entry, credit validation, service and equipment setup, and final provisioning steps to ensure smooth service activation.
 
+**Process Flow**
+![Residential Install Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/residential_install_process_flow.png)
+
 **2. Actors**
 
 * Customer Service Representative (CSR) - Enters customer details, verifies information, and ensures the order is processed correctly.
@@ -13,9 +16,6 @@ This use case describes the Residential Install (RI) Order Process at Frontier C
 * Credit Check System - Runs a credit check to assess eligibility for service activation.
 * Service & Equipment System - Configures service setup and equipment allocation.
 * Plant Provisioning Team - Reviews and provisions network infrastructure to support the new installation.
-
-**Process Flow**
-![Residential Install Process Flow Chart](https://github.com/mediasetio/portfolio/blob/main/residential_install_process_flow.png)
 
 **3. Pre-Conditions**
 
