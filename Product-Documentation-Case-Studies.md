@@ -17,6 +17,8 @@ We designed and built the first iteration of the online product (eRepo), which c
 Since we pulled all data from Gamma, we expanded the data set to include not only content and creative but also performance related metrics such as total sends, open rate, click rate, unsubscribe rate, bounce rate, as well as metadata including country, language, user agent, device type (desktop, mobile, tablet). eRepo quickly evolved from a data bank of email images to a full blown performance tracking and data visualization app, which let PMM's select specific date ranges and analyze the performance of their email marketing campaigns.
 The product was developed further to include feature requests from PMM's, such as the ability to Select a Date Range, Show Top & Bottom Performers, Select Specific Campaigns to Compare Creative and Performance, Geo Location and Map Visualization, Conditional Formatting and Thresholds, Downloading CSV Reports, Compare Performance by AXP, Show Aggregate Metrics at the Product Level, Geo Data Filters to Show Performance by Country, AXP Filters, AXP ID's, Direct Links to Gamma. eRepo was eventually renamed to Sampi.
 
+![Google Sampi Email Performance Case Study](https://github.com/mediasetio/portfolio/blob/main/images/Google-Sampi-Case-Study.png)
+
 **The Result**
 
 Over 250 Google PMM's gained access to Sampi and spent an average of 7-10 min per session. Sampi captured 18,618 email deployments since 2013 through Q2 of 2014 across 44 Google Products, 242 Geographic Regions in 74 languages.
