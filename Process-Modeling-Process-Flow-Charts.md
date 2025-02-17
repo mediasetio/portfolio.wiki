@@ -93,14 +93,6 @@ The flow begins by validating the availability of vacation service, followed by 
 
 ![Customer Going on Vacation Business Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/vacation-process-flow.png)
 
-**RI – Install Order Process – Frontier Communications**
-
-This flow chart outlines the Residential Install (RI) Order Process at Frontier Communications, detailing the steps required to set up a new service for customers. The process begins with entering the customer’s information, including physical address and billing details, followed by running a credit check and completing directory and calling card configurations.
-
-Once service and equipment details are confirmed, additional steps include plant provisioning, reviewing work records, and ensuring proper scheduling. The process concludes with updating the service order and final review to confirm all tasks are complete. This documentation helped streamline the service installation process by providing clear, step-by-step guidance for customer onboarding.
-
-![Residential Install Flow Chart](https://github.com/mediasetio/portfolio/blob/main/images/Residential-Installation-Landline-Business-Process-Flow.png)
-
 ## Propertyware
 
 **Contracting and Provisioning – Future State Process Flow (Propertyware)**
