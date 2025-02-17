@@ -94,8 +94,6 @@ CRU has registered the actual 3G Microcell device
 
 ![CRU Self Registration Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/cru_self_registration_flowchart_use_case.png)
 
-![Business Process Overview High Level Flow](https://github.com/mediasetio/portfolio/blob/main/images/Business_Process_Overview_Flow_Chart_Diagram.png)
-
 ## Hawaiian Telecom
 
 ### Use Case | Validate Existing Customer
