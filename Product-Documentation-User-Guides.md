@@ -20,9 +20,9 @@ To resolve a patient match, users begin by reviewing the Patient Information Pan
 
 If no match is accurate, users can create a new record by selecting “Create New Patient Record” to establish a new entry for the claim. Otherwise, they finalize the selection by clicking “Link Patient and Save”, ensuring the claim is correctly associated. By following this structured approach, users can efficiently resolve entity mismatches, reducing errors in patient billing and minimizing claim processing delays.
 
-![Entity Resolution Patient Records](https://github.com/mediasetio/portfolio/blob/main/images/entity_resolution_user_guide.png)
+### Content Development | User Guide
 
-![Claims Management Web Application](https://github.com/mediasetio/portfolio/blob/main/images/medical_claims_management_web_desktkop.png)
+![Entity Resolution Patient Records](https://github.com/mediasetio/portfolio/blob/main/images/entity_resolution_user_guide.png)
 
 ### Microsoft AdCenter
 ### Uber Reports Studio
