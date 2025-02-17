@@ -7,6 +7,7 @@ This portfolio showcases a collection of projects where I’ve led content strat
 ### What You’ll Find Here
 
 * Content for Complex Systems: Examples from projects like Uber’s Driver Partner Portal, where I developed content explaining IRS tax requirements and backup withholding, or the HSI Medical Billing app, where I optimized messaging to support medical coding and claim processing.
+
 * User-Focused Product Documentation: From product guides to interactive learning platforms, including my work with YouTube Creator Academy and AMEX Partner Portal, where content is designed to support real-world workflows and learning outcomes.
 
 * Data Visualization and Dashboards: See how I shaped content for tools like Google’s Sampi (eRepo), simplifying performance data for marketers to analyze email campaigns using visual filters, thresholds, and comparisons.
