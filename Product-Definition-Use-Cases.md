@@ -13,7 +13,7 @@ This use case describes the installation of a new certificate chain on the Charg
 The CPMS is responsible for managing and controlling the charging stations and can now also help set them up for ISO15118 Plug and Charge. In this use case the CPMS sends a request to a charging station to install a new certificate chain, which is used for secure communication during Plug & Charge transactions. The charging station validates and installs the new certificate chain, then sends a confirmation back to the Central System (CPMS).
 
 **Actors:**
- 
+
 * Charge Point Management System (Central System)
 * Charging Station.
 
@@ -41,25 +41,31 @@ The CPMS is responsible for managing and controlling the charging stations and c
 ### Use Case | Register CRU for POC
 
 **About this Use Case**
+
 This use case explains the different steps, which an existing Corporate Responsibility User (CRU) has to take in order to register a new 3G Microcell device in POC. CRU creates an account after verifying his ATT Wireless phone number (via SMS PIN from POC) and his email (via verification email from POC). CRU then registers the device by entering its serial number on the website. The main actors in this use case are CRU and POC. 
 
 **Use Case Summary**
+
 The purpose of this use case is to document the processes enabling Corporate Responsibility Users (CRU’s) to recover their login password for the Premier Online Care (POC) site.
 
 **Actors**
+
 POC Website 
 CRU
 
 **Triggers**
+
 CRU enters email and wireless number to retrieve his username by email.
 CRU accepts terms and conditions and clicks Continue to get a verification email from POC.
 CRU enters device number to register the 3G Microcell device.
 
 **Pre-Conditions**
+
 CRU has the 3G Microcell device
 CRU has access to the 3G Microcell Login website via the Internet
 
 **Post-Conditions**
+
 CRU has recovered created a 3G Microcell POC account
 CRU has registered the actual 3G Microcell device
 
@@ -84,7 +90,9 @@ CRU has registered the actual 3G Microcell device
 * CRU views device set up confirmation
 * CRU views set up and manage device landing page (if needed) CRU updates and saves device settings
 
-Business Process Flow Diagram
+**Business Process Flow Diagram**
+
+![CRU Self Registration Process Flow](https://github.com/mediasetio/portfolio/blob/main/images/cru_self_registration_flowchart_use_case.png)
 
 ![Business Process Overview High Level Flow](https://github.com/mediasetio/portfolio/blob/main/images/Business_Process_Overview_Flow_Chart_Diagram.png)
 
