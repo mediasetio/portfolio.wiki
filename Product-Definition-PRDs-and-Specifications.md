@@ -1,4 +1,4 @@
-## Microsoft AdCenter 
+## Microsoft
 
 ### Specification Writing | AdCenter | Change History (Excerpt)
 
@@ -84,6 +84,7 @@ Biggest pain point: Having to call support to access change history.
 Ideal solution: Direct self-service access to Change History Reports to avoid unnecessary delays.
 
 ===========================================================================================
+## Microsoft
 
 ### Specification Writing | AdCenter | Campaign Analytics (Excerpt)
 
