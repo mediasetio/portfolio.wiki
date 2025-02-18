@@ -13,11 +13,11 @@
 ### [Mobile Applications](Digital-Media-Mobile-Applications)
 ### [Web Applications](Digital-Media-Web-Applications)
 
-# Quality Assurance
-### [UAT Documentation](Quality-Assurance-UAT-Documentation)
-
 # Print Media
 ### [Tax Documentation](Print-Media-Tax-Documentation)
+
+# Quality Assurance
+### [UAT Documentation](Quality-Assurance-UAT-Documentation)
 
 # Websites
 ### [Consumer Websites](Websites-Consumer-Websites)
