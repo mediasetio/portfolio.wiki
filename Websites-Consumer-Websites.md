@@ -1,6 +1,6 @@
-# City Stage 
+## City Stage 
 
-## Copy Writing | Events Venue
+### Copy Writing | Events Venue
 
 City Stage is a live events and entertainment venue designed to host a variety of performances and gatherings, including concerts and private events. [https://citystage.bg/](https://citystage.bg/en/about/)
 
@@ -20,5 +20,12 @@ Our role involved crafting content that clearly communicated the company’s uni
 
 ![Spectrum Fabric Dyeing Home Page Content](https://github.com/mediasetio/portfolio/blob/main/images/spectrum_home_page_content.png)
 
-## TR
-https://tennisround.com/
+## Tennis Round
+
+### Content Creation and Messaging | Sports and Recreation
+
+Tennis Round is an online platform designed to connect tennis players based on their location and skill level, making it easier to find local playing partners. With a network of over 40,000 players across 6,000 cities, the platform facilitates seamless matchmaking by sending notifications via email and SMS when a suitable opponent is found. Players can confirm matches directly and engage in local or travel-based games with ease. The website also allows users to filter players by skill level, gender, and location, ensuring a well-matched playing experience. [https://tennisround.com/](https://tennisround.com/)
+
+Our role in this project involved crafting clear, engaging, and conversion-driven content while collaborating with the business owner and design team to refine user flows and UX copy. We ensured that messaging throughout the site emphasized the benefits of the platform, simplified navigation, and encouraged user engagement. The content strategy balanced functional clarity with an inviting tone, guiding players to sign up, explore available courts, and seamlessly set up matches. By optimizing the UI copy and refining onboarding language, we helped Tennis Round create a smooth and compelling user experience for tennis enthusiasts.
+
+Beyond finding partners, Tennis Round enables users to personalize their tennis experience by selecting home courts, tracking matches, and building a network of preferred players. The site integrates an intuitive court locator feature, allowing players to find and select courts near them for easy scheduling. Whether players prefer recurring partners or a variety of opponents, Tennis Round provides a structured way to manage their tennis connections and game calendar.
