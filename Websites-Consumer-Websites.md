@@ -10,8 +10,14 @@ For private events, City Stage caters to corporate clients, hosting company part
 
 ![City Stage Home Page Content](https://github.com/mediasetio/portfolio/blob/main/images/city_stage_home_page.png)
 
-## Spectrum
-https://www.spectrumfirm.com/
+## Spectrum 
+
+### Content Development | Custom Fabric Dyeing
+
+The Spectrum Custom Fabric Dyeing website was developed to showcase the company’s specialized services in fabric dyeing for various applications, including garments, upholstery, and textiles requiring high colorfastness. The site provides detailed information about the company’s expertise, industry experience, and proprietary dyeing processes, while also serving as a functional tool for customer engagement through free estimates and order processing. [https://www.spectrumfirm.com/](https://www.spectrumfirm.com/)
+
+Our role involved crafting content that clearly communicated the company’s unique selling points, technical expertise, and service details, ensuring that prospective customers could quickly understand the value Spectrum offers. Working closely with the business owner, we structured the site’s messaging to highlight industry credibility, high-quality results and decades of experience in textile dyeing. The content also guided users through the ordering process, emphasizing ease of use and customer support.
+
 ![Spectrum Fabric Dyeing Home Page Content](https://github.com/mediasetio/portfolio/blob/main/images/spectrum_home_page_content.png)
 
 ## TR
