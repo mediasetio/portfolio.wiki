@@ -119,6 +119,12 @@ This process ensures that Uber complies with IRS regulations while giving payees
 
 ### Medical Claims Processing – Healthcare Systems Integrations
 
+**Medical Billing and Claims Processing**
+
+This flowchart illustrates the end-to-end medical claims processing workflow at a health services integrations company, highlighting how medical codes and insurance eligibility are managed. The process involves capturing service data, verifying information, resolving entities, and ensuring accuracy through quality assurance. Once validated, claims are grouped into ASCII batches for upload and archived after processing.
+
+![Healthcare Claim Entry Process Flow Future State](https://github.com/mediasetio/portfolio/blob/main/images/healthcare_claim_entry_future%20_state_process_flow_chart.png)
+
 **Insurance Verification and Claims Entry Process**
 
 This flow chart outlines the insurance verification and claims entry workflow at a health services company, focusing on the steps to process, verify, and prepare claims for submission. The process begins with RPM Docs, where documents from the intake list are indexed and relevant information—such as account numbers and dates of service (DOS)—is entered into the system.
