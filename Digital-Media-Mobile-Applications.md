@@ -22,7 +22,13 @@ Micro-content was important to ensure customers could easily understand how to p
 
 ## Uber
 
-### Microcopy and UX Content | Driver App 
+### Microcopy and UX Content | Driver App
+
+In this project for Uber, we extended the Driver app to provide driver partners with the option to request their 1099 tax form by mail. By default, all driver-partners who crossed the earnings threshold for their state would automatically receive their 1099 form online. However, if any users wanted to request a paper form sent via mail, they’d have that option within the app. Our role was to shape the navigation while crafting all microcopy and messaging to ensure clarity across different states and driver profiles.
+
+![Entry Point and Navigation to Tax Profiles and Tax Documents Uber Driver App](https://github.com/mediasetio/portfolio/blob/main/images/entry-point-and-navigation-tax-info-settings-driver-app-mockup.png)
+
+The flow begins in the Account section of the Driver app, where drivers can navigate to Tax Info and then access their 1099 Tax Forms. Drivers are given an explanation of how tax forms are made available, along with a clear Delivery Method option. The accompanying screens guide them through confirming their tax address and selecting the option to receive the form by mail.
 
 ![Tax Form Delivery Method Selection Digital or Mail Uber Driver App Mockups](https://github.com/mediasetio/portfolio/blob/main/images/delivery-method-tax-forms-uber-driver-app-mockup.png)
 
