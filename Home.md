@@ -14,7 +14,7 @@ This portfolio showcases a collection of projects where I’ve led content strat
 
 **[Wireframes](https://github.com/mediasetio/portfolio/wiki/Product-Definition-Wireframes):** Visual blueprints that bridge content and design, ensuring clarity in layout, functionality and user experience. I’ve collaborated closely with designers and product teams to create wireframes that align content structure with user needs and business objectives.
 
-**Use Cases:** Detailed scenarios that outline user interactions with a system, defining requirements and expected outcomes. Such use cases have helped teams understand user behavior, refine product features and apply desired functionality across different workflows, as informed by different use cases.
+**[Use Cases](https://github.com/mediasetio/portfolio/wiki/Product-Definition-Use-Cases):** Detailed scenarios that outline user interactions with a system, defining requirements and expected outcomes. Such use cases have helped teams understand user behavior, refine product features and apply desired functionality across different workflows, as informed by different use cases.
 
 **Specifications:** Samples of application and systems documentation outlining requirements, business rules and technical details to guide development and maintain team alignment.
 
