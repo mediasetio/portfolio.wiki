@@ -21,3 +21,13 @@ We led content development and partner messaging for Google's Co-Marketing progr
 To maximize engagement, we structured content around ease of use—breaking down complex advertising concepts into simple, step-by-step instructions. We highlighted the key benefits of Google Ads and AdWords Express, reinforcing their effectiveness and flexibility. We also wrote messaging content that addressed common user concerns, such as how to claim promotional credits and where to access free setup support. 
 
 ![Adwords Comarketing Promo Vouchers Content](https://github.com/mediasetio/portfolio/blob/main/images/adwords_promo_vouchers__content.png)
+
+## Google
+
+### Content Development | AdWords Email Campaigns
+
+These are sample email drafts from AdWords campaigns looking to educate advertisers on the platform's benefits and opportunities. They often pointed out to advertisers key results, top performing ads, keywords and recommendations for optimization, highlighting clicks, impressions, click-through rate (CTR%) and cost-per-click (CPC). Such performance summaries helped helping advertisers understand their reach and engagement. 
+
+Our role in this campaign involved shaping the content strategy, structuring the messaging and developing copy elements - subject lines, headers, body and calls to action (CTAs). We focused on making the content digestible and visually structured, balancing data-driven insights with persuasive language to drive user action. The CTAs, such as "adjust your budget" and "Go to your account," were crafted to encourage advertisers to make informed decisions and improve their campaign performance.
+
+![Email Marketing Campaign Content](https://github.com/mediasetio/portfolio/blob/main/images/adwords_email_campaign_performance_content.png)
