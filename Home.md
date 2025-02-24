@@ -6,7 +6,7 @@ This portfolio showcases a collection of projects where I’ve led content strat
 
 ### Here You'll Find Samples From:
 
-**Case Studies:** Real-world examples of content in action. These case studies highlight projects where content strategy, messaging, and execution played a key role in solving business challenges—whether it was improving usability, reducing support calls, or enhancing customer engagement.
+**[Case Studies](https://github.com/mediasetio/portfolio/wiki/Product-Documentation-Case-Studies):** Real-world examples of content in action. These case studies highlight projects where content strategy, messaging, and execution played a key role in familiar challenges around usability, reducing support calls, or enhancing customer engagement.
 
 **Copy Decks:** Structured content documentation used to guide development and ensure consistency across digital experiences. From website redesigns to product interfaces, I’ve created detailed copy decks that align messaging with brand voice and UX best practices.
 
