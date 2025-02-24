@@ -16,7 +16,7 @@ This portfolio showcases a collection of projects where I’ve led content strat
 
 **[Use Cases](https://github.com/mediasetio/portfolio/wiki/Product-Definition-Use-Cases):** Detailed scenarios that outline user interactions with a system, defining requirements and expected outcomes. Such use cases have helped teams understand user behavior, refine product features and apply desired functionality across different workflows, as informed by different use cases.
 
-**Specifications:** Samples of application and systems documentation outlining requirements, business rules and technical details to guide development and maintain team alignment.
+**[Specifications](https://github.com/mediasetio/portfolio/wiki/Specifications):** Samples of application and systems documentation outlining requirements, business rules and technical details to guide development and maintain team alignment.
 
 **Product & Service Guides:** Examples from projects like Uber’s Driver Partner Portal, where I developed content explaining IRS tax requirements and backup withholding, or the HSI Medical Billing app, where I optimized messaging to support medical coding and claim processing. 
 
