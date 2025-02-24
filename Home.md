@@ -16,7 +16,7 @@ This portfolio showcases a collection of projects where I’ve led content strat
 
 **[Use Cases](https://github.com/mediasetio/portfolio/wiki/Product-Definition-Use-Cases):** Detailed scenarios that outline user interactions with a system, defining requirements and expected outcomes. Such use cases have helped teams understand user behavior, refine product features and apply desired functionality across different workflows, as informed by different use cases.
 
-**[Specifications](https://github.com/mediasetio/portfolio/wiki/Specifications):** Samples of application and systems documentation outlining requirements, business rules and technical details to guide development and maintain team alignment.
+**[Specifications](https://github.com/mediasetio/portfolio/wiki/Specifications):** Excerpts from application and systems documentation outlining business and system requirements requirements, business rules and technical details to guide development and maintain team alignment.
 
 **[Process Mapping and Workflow Design](https://github.com/mediasetio/portfolio/wiki/Process-Modeling-Process-Flow-Charts):** Every business has workflows—whether it’s onboarding new customers, processing orders, or handling support requests. I’ve worked on process modeling projects that map how things work today and design improved workflows for the future. These models help teams identify inefficiencies, streamline operations, and make informed decisions about automation, technology, and policy changes.  
 
