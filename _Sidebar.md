@@ -14,7 +14,7 @@
 ### [Web Applications](Digital-Media-Web-Applications)
 
 # Print Media
-### [Financial Documentation](Print-Media-Tax-Documentation)
+### [Tax Documentation](Print-Media-Tax-Documentation)
 
 # Quality Assurance
 ### [UAT Documentation](Quality-Assurance-UAT-Documentation)
