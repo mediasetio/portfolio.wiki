@@ -18,7 +18,7 @@ This portfolio showcases a collection of projects where I’ve led content strat
 
 **[Specifications](https://github.com/mediasetio/portfolio/wiki/Specifications):** Samples of application and systems documentation outlining requirements, business rules and technical details to guide development and maintain team alignment.
 
-**Process Mapping & Workflow Design:** Every business has workflows—whether it’s onboarding new customers, processing orders, or handling support requests. I’ve worked on process modeling projects that map how things work today and design improved workflows for the future. These models help teams identify inefficiencies, streamline operations, and make informed decisions about automation, technology, and policy changes.  
+**[Process Mapping and Workflow Design](https://github.com/mediasetio/portfolio/wiki/Process-Modeling-Process-Flow-Charts):** Every business has workflows—whether it’s onboarding new customers, processing orders, or handling support requests. I’ve worked on process modeling projects that map how things work today and design improved workflows for the future. These models help teams identify inefficiencies, streamline operations, and make informed decisions about automation, technology, and policy changes.  
 
 **Product & Service Guides:** Examples from projects like Uber’s Driver Partner Portal, where I developed content explaining IRS tax requirements and backup withholding, or the HSI Medical Billing app, where I optimized messaging to support medical coding and claim processing. 
 
