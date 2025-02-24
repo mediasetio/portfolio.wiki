@@ -14,6 +14,12 @@ This portfolio showcases a collection of projects where I’ve led content strat
 
 **Process Mapping & Workflow Design:** Every business has workflows—whether it’s onboarding new customers, processing orders, or handling support requests. I’ve worked on process modeling projects that map how things work today and design improved workflows for the future. These models help teams identify inefficiencies, streamline operations, and make informed decisions about automation, technology, and policy changes.  
 
+**Medical Billing and Claims Processing**
+
+This flowchart illustrates the end-to-end medical claims processing workflow at a health services integrations company, highlighting how medical codes and insurance eligibility are managed. The process involves capturing service data, verifying information, resolving entities, and ensuring accuracy through quality assurance. Once validated, claims are grouped into ASCII batches for upload and archived after processing.
+
+![Healthcare Claim Entry Process Flow Future State](https://github.com/mediasetio/portfolio/blob/main/images/healthcare_claim_entry_future%20_state_process_flow_chart.png)
+
 **Case Studies:** Real-world examples of content in action. These case studies highlight projects where content strategy, messaging, and execution played a key role in solving business challenges—whether it was improving usability, reducing support calls, or enhancing customer engagement.
 
 **Copy Decks:** Structured content documentation used to guide development and ensure consistency across digital experiences. From website redesigns to product interfaces, I’ve created detailed copy decks that align messaging with brand voice and UX best practices.
