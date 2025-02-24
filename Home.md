@@ -10,7 +10,7 @@ This portfolio showcases a collection of projects where I’ve led content strat
 
 **[Copy Decks](https://github.com/mediasetio/portfolio/wiki/Product-Definition-Copy-Decks):** Structured content documentation used to guide development and ensure consistency across digital experiences. From website redesigns to product interfaces, I’ve created detailed copy decks that align messaging with brand voice and UX best practices.
 
-**User Guides:** Clear and concise documentation designed to help users get the most out of a product or service. Whether it’s a step-by-step onboarding guide, a troubleshooting manual, or a set of best practices, I focus on making information easy to find and follow.
+**[User Guides](https://github.com/mediasetio/portfolio/wiki/Product-Documentation-User-Guides):** Clear and concise documentation designed to help users get the most out of a product or service. Whether it’s a step-by-step onboarding guide, a troubleshooting manual, or a set of best practices, I focus on making information easy to find and follow.
 
 **Wireframes:** Visual blueprints that bridge content and design, ensuring clarity in layout, functionality and user experience. I’ve collaborated closely with designers and product teams to create wireframes that align content structure with user needs and business objectives.
 
