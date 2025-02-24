@@ -22,6 +22,6 @@ This portfolio showcases a collection of projects where I’ve led content strat
 
 **[Product & Service Guides](https://github.com/mediasetio/portfolio/wiki/Product-Documentation-User-Guides):** Examples from projects like Uber’s Driver Partner Portal, where I developed content explaining IRS tax requirements and backup withholding, or the HSI Medical Billing app, where I optimized messaging to support medical coding and claim processing. 
 
-**User-Focused Documentation:** From product guides to interactive learning platforms, including my work with YouTube Creator Academy and AMEX Partner Portal, where content is designed to support real-world workflows and learning outcomes.  
+**[User-Focused Documentation](https://github.com/mediasetio/portfolio/wiki/Digital-Media-Web-Applications):** From product guides to interactive learning platforms, including my work with YouTube Creator Academy and AMEX Partner Portal, where content is designed to support real-world workflows and learning outcomes.  
 
 **Dashboards & Performance Tracking:** See how I shaped content for tools like Google’s Sampi (eRepo), simplifying marketing data so teams can track and analyze email campaigns using visual filters, thresholds, and comparisons.  
