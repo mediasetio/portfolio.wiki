@@ -1,6 +1,6 @@
 ### Welcome to My Content Portfolio  
 
-Hi there! I'm a content strategist and technical writer with a passion for creating user-friendly content that makes information clear, actionable, and easy to understand. With extensive experience across industries like tech, fintech, healthcare, and e-commerce, I specialize in crafting content that aligns with business goals while improving user engagement and satisfaction.  
+Hi there! I'm a seasoned producer of digital experiences with a passion for creating user-friendly content that makes information clear, actionable, and easy to understand. With extensive experience across industries like tech, fintech, healthcare, and e-commerce, I specialize in crafting content that aligns with business goals while improving user engagement and satisfaction.  
 
 This portfolio showcases a collection of projects where I’ve led content strategy and development—from writing UX copy, in-app messaging, and technical documentation to developing end-to-end communication strategies. My role has often involved collaborating with cross-functional teams, including product managers, designers, developers, and legal, to ensure content is not only clear and consistent but also compliant with industry regulations.  
 
